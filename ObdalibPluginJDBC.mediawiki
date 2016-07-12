@@ -31,7 +31,7 @@ The following is the list of drivers that we have used, and for which we provide
 |- 
 |  PostgreSQL 
 |  PostgreSQL JDBC4 Driver 
-|  9.1-902 
+|  9.4-1201-jdbc41 
 |  org.postgresql.Driver 
 |  [http://jdbc.postgresql.org/download.html download] 
 |  
