@@ -111,7 +111,7 @@ SELECT  ?title  (?fullPrice*?discount) AS ?customerPrice)
 ```
 </ol>
 * '''Hash functions''' in oracle are supported only if DBMS_CRYPTO is enabled by the DBA.
-* '''Hash''', '''timezone''' and '''uiid''' functions are supported based on the database see [[SupportedSparqlFunctions |Supported Sparql Functions]] for more information.
+* '''Hash''', '''timezone''' and '''uiid''' functions are supported based on the database see [[OntopSPARQLFunctions |Supported Sparql Functions]] for more information.
 * Using Oracle '''strBefore''' and '''strAfter''' SPARQL functions return null instead of an empty string when no result has been found.
 * ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', 
 ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported .
