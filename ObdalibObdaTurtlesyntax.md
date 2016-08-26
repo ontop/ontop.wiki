@@ -1,0 +1,1 @@
+:book{bk_code} a :Book ; :bookTitle {bk_title}^^xsd:string .
