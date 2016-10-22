@@ -8,14 +8,12 @@ The Datasource Manager is the first sub-tab of the '''ontop Mappings''' tab. Usi
 
 [[attachments/ontopProUserManual/ontop-tab-datasource-manager-updated.png | width=620px]] 
 
-Your OBDA model will consist of one or more [[ontopOBDAModel#Data_source| data source declarations]]. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
+Your OBDA model will consist of one [[ontopOBDAModel#Data_source| data source declaration]]. The source must be a JDBC data source and you must provide the usual JDBC connection parameters for them: 
 
 * The JDBC URL string. 
 * The database username,
 * The database password, and 
 * The JDBC driver.
-
-In version previous to version 1.17 making a data source declaration requires you to click the "Create New..." button and enter the parameters. 
 
 Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
 
