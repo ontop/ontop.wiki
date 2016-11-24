@@ -8,6 +8,7 @@ In the following we present in a categorized manner the remaining open issues th
 *'''DateTime''' with timezone presents a problem.
 
 === SPARQL ===
+*Semantic Index (classic) mode do not support string operation over URI
 *Quest can only process SPARQL queries that are well-designed graph patterns (Perez, Arenas & Gutierrez 2006).
 *'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that our equality evaluation doesn't allow for hierarchy of types.
 *'''Equality''' has a mislead comparison since it doesn't compare value space. Example:  <code>"1"^^xsd:double</code> and <code>"1.0e0"^^xsd:double </code> should be the same using equality, but Quest treats them as two different values.
