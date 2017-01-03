@@ -38,7 +38,9 @@ $ mvn release:perform
 # mvn release:perform  -DconnectionUrl=scm:git:git@github.com:ontop/ontop.git -Dtag=ontop-1.17.0
 ```
 
-### [[Build Ontop bundles|Build]]
+### Build Ontop bundles
+
+* [[Build Instruction|Build]]
 
 ```console
 $ ./build-release.sh 
