@@ -7,6 +7,7 @@ __TOC__
 * [http://www.sts.tu-harburg.de/ Hamburg University of Technology (TUHH), Germany]: OBDA is used for continous queries on data streams. 
 * [http://en.psu.ru/ Perm State University, Russia]: enhancing legacy information systems with a natural language query interface service; automating OBDA frameworks configuration.
 * [http://www.lr.tudelft.nl/nl/organisatie/afdelingen/control-and-operations/section-air-transport-and-operations/ Delft University of Technology - Section Air Transport and Operations, The Netherlands]: Automating contextualized maintenance documentation; OBDA used for contextualized information provisioning to line maintenance technicians.
+* [https://www.researchgate.net/publication/281275158_Recruit_-_An_Ontology_Based_Information_Retrieval_System_for_Clinical_Trials_Recruitment Recruit System] A. C. Camargo Cancer Center - Ontop is used for extracting data from relational databases into ontologies to feed a search engine for clinical trial recruiting.
 
 = Industry =
 * [https://www.fluidops.com/en/ fluid Operations (fluidOps)] is commercializing Optique platform where Ontop is the core query transformation module.
