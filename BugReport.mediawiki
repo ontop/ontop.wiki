@@ -32,7 +32,7 @@ Modify the line of the logback.xml file from <code><root Level="info"></code> to
 After running the test, get the log file from ''/OpenRDF Sesame/logs''.
 
 ===Asking for help or information===
-If you are not reporting a bug but just asking for help using the program.
+If you are not reporting a bug but just asking for help using the program:
 * Have a look at our [https://github.com/ontop/ontop/wiki wiki].
 * Check our pages with [[FAQ | FAQ]], [[ObdalibPluginTroubleshooting |Troubleshooting]] and [[ObdalibIssues | Known Issues]].
 * Please state where you have already looked for the answer to your question, this will help us improve or update our documentation.
