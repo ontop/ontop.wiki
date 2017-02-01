@@ -20,6 +20,9 @@ You should go to the folder ''conf'' of Protege and modify the line of the ''log
 When you restart Protege you will have more information in the command line, that can be useful to understand the problem.
 You can send us the generated log file from Protege starting from ''Window -> Show log... -> Show log file -> protege.log''
 
+'''Unable Command line interface log.'''
+By default command line interface has already the debug mode set. You can find the information about the log in the ontop distribution to the folder ''log''.
+
 '''Unable Sesame log.'''
 It is possible to see the log of Sesame Workbench going to the data directory [ADUNA_DATA]. 
 Sesame Server by default stores its data in a directory ''%APPDATA%\Aduna\OpenRDF Sesame'' (on Windows),
