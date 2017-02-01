@@ -33,8 +33,7 @@ To learn the [[ObdalibQuestMappinglanguage| mapping language]].
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
 
 ====How can I start using -ontop-?====
-We recommend to Start following an easy example: 
-[[SimpleHelloWorldTutorial|this example]] 
+We recommend to Start following easy examples. See the [https://github.com/ontop/ontop/wiki#start-here| Start here] section.
 
 ==== How Do I use ontop together with Protege?====
 See this [[ontopProUserManual| page]].
