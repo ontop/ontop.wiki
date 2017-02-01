@@ -20,9 +20,9 @@ You can send us the generated log file from Protege starting from ''Window -> Sh
 '''Unable Sesame log.'''
 It is possible to see the log of Sesame Workbench going to the data directory [ADUNA_DATA]. 
 Sesame Server by default stores its data in a directory ''%APPDATA%\Aduna\OpenRDF Sesame'' (on Windows),
-''$HOME/.aduna/openrdf-sesame'' (on Linux), or ''$HOME/Library/Application Support/Aduna/OpenRDF Sesame''(on Mac OSX). 
-Change the log to DEBUG in ''/OpenRDF Sesame/conf/logback.xml''
-Modify the line of the logback.xml file from <code><root Level="info"></code> to <code><root Level ="debug"></code>.
+''$HOME/.aduna/openrdf-sesame'' (on Linux), or ''$HOME/Library/Application Support/Aduna/OpenRDF Sesame''(on Mac OSX). <br />
+Change the log to DEBUG in ''/OpenRDF Sesame/conf/logback.xml''. 
+Modify the line of the logback.xml file from <code><root Level="info"></code> to <code><root Level ="debug"></code>.  <br />
 After running the test, get the log file from ''/OpenRDF Sesame/logs''.
 
 ===Asking for help or information===
