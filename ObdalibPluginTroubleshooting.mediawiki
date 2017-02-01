@@ -19,9 +19,11 @@ cd /Applications/Protege_5
 sh run.sh
 </pre>
 
+Remember to set the console output to debug mode. You should go to the folder conf of Protege and modify the line of the <tt>logback.xml</tt> file from <code><root Level="info"></code> to <code><root Level ="debug"></code>. 
+
 ==== Class file has wrong version ====
 
-This error may appear if the Java virtual machine's version is other different than 1.8.
+This error may appear if the Java virtual machine's version is other than 1.8.
 
 ```
 $ java -version
@@ -34,7 +36,7 @@ If the JVM version is not 1.8, you should configure your system's path to use by
 
 ==== JDBC tab missing ====
 
-If the JDBC Plugin tab is not showing up in your configuration dialog, there might be problems with class resolution and a corrupted configuration. To fix this, '''reset Protege's configuration'''. This can be done in the '''splash screen''' under the '''More actions''' menu.
+If the JDBC Plugin tab is not showing up in your configuration dialog, there might be problems with class resolution and a corrupted configuration. To fix this, '''reset Protege's configuration'''. This can be done from Protege Preferences clicking on the button '''Reset preferences...''' .
 
 ==== OutOfMemory with MySQL ====
 
