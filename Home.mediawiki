@@ -44,6 +44,7 @@ The most recent release is ontop 1.18, released on May 26, 2016.
 == Troubleshooting ==
 * [[ObdalibIssues| Known Issues]]
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
+* [[BugReport | Reporting a bug]]
 
 == Developers ==
 * [[ DeveloperHowToEclipse | Use Eclipse or IntelliJ to develop Ontop ]]
