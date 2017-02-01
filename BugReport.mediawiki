@@ -5,8 +5,11 @@ If you are sure you found a bug, use [https://github.com/ontop/ontop/issues GitH
 When reporting a bug, please make sure that you are using [https://sourceforge.net/projects/ontop4obda/ the latest version of Ontop] and provide a minimal reproducible example.
 
 ===Reporting a possible bug===
+* Perform a search between current and past issues. If it is an open issue, add a comment to the existing issue instead of opening a new one.
+* Let us know which version of Ontop are you using and in which setting (Protege, SPARQL endpoint, Cli, Java API)
 * State what happened and also state what you expected to see.
-* If you have precise steps to reproduce the bug send us a set of ontology/mappings/query (as small as possible) <br /> so we can reproduce the problem. Otherwise send us the complete ontology, mapping and query files.
+* If you have precise steps to reproduce the bug, explain each step and send us a set of ontology/mappings/query (as small as possible) <br /> so we can reproduce the problem. Otherwise send us the complete ontology, mapping and query files.
+* If you cannot reliably reproduce the test provide details about how often the problem happens and under which conditions it normally happens.
 * If the program generated an error, report what the error message was and how it occurred.
 * Add the log file in debug mode to help us to track the issue (more information follows).
 
@@ -26,5 +29,7 @@ Modify the line of the logback.xml file from <code><root Level="info"></code> to
 After running the test, get the log file from ''/OpenRDF Sesame/logs''.
 
 ===Asking for help or information===
-If you are not reporting a bug but just asking for help using the program,
-please state where you have already looked for the answer to your question, this will help us improve or update our documentation.
+If you are not reporting a bug but just asking for help using the program.
+* Have a look at our [https://github.com/ontop/ontop/wiki wiki].
+* Check our pages with [[FAQ | FAQ]], [[ObdalibPluginTroubleshooting |Troubleshooting]] and [[ObdalibIssues | Known Issues]].
+* Please state where you have already looked for the answer to your question, this will help us improve or update our documentation.
