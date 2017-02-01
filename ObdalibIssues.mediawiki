@@ -3,14 +3,14 @@
 In the following we present in a categorized manner the remaining open issues the user has to be aware of:
 
 === RDF ===
-*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime. We do not support types in data properties given by the ontology (rdfs:range).
+*'''Datatypes:''' at the moment we support part of the standard datatypes. See [[OntopDatatypes| Ontop Datatypes]].
 *'''GRAPH''' is not supported yet.
-*'''DateTime''' with timezone presents a problem.
+*'''Timezone''' can give problem due to different time based on the local timezone
 
 === SPARQL ===
 *Semantic Index (classic) mode do not support string operation over URI
 *Quest can only process SPARQL queries that are well-designed graph patterns (Perez, Arenas & Gutierrez 2006).
-*'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that our equality evaluation doesn't allow for hierarchy of types.
+*Simple literal is traslated as rdfs:Literal
 *'''Equality''' has a mislead comparison since it doesn't compare value space. Example:  <code>"1"^^xsd:double</code> and <code>"1.0e0"^^xsd:double </code> should be the same using equality, but Quest treats them as two different values.
 *'''Custom datatypes''' in Quest are not supported.  Example:
 <ol>
@@ -62,7 +62,7 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''Complex nested FILTER-s''': there are cases in which it doesn't work. Users should note these cases and report it to us.
 *'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
 *'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
-*'''Aggregates''': HAVING condition is not (yet) supported. Using aggregate functions over any data type will return DOUBLE as a result data type. 
+*'''Aggregates''': Sggregate functions are not (yet) supported.
 *'''REGEX''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
 *When we query for datatypes we do not support subtype retrieval. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
 *'''URI''' with a hierarchical directory path of the form directory/directory/.../name are supported if we use them without prefix or with complete prefix. Example we can query <code> <http://en.wikipedia.org/wiki/BMW_7_Series#section/help></code> using it as it is  or with a complete prefix as:
@@ -114,14 +114,12 @@ SELECT  ?title  (?fullPrice*?discount) AS ?customerPrice)
 * '''Hash functions''' in oracle are supported only if DBMS_CRYPTO is enabled by the DBA.
 * '''Hash''', '''timezone''' and '''uiid''' functions are supported based on the database see [[OntopSPARQLFunctions |Supported Sparql Functions]] for more information.
 * Using Oracle '''strBefore''' and '''strAfter''' SPARQL functions return null instead of an empty string when no result has been found.
-* ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', 
-''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported .
+* ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported .
 
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
 *Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, `rdf:type` doesn't work appropriately. 
-* `rdfs:label` in the mapping is not recognised by Protege, unless `rdfs:label` is declared as a DatatypeProperty.
 * Two columns with the same name are treated as equal to each other. Example:
 <ol>
 <pre>
