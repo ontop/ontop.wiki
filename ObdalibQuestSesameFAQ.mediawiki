@@ -62,6 +62,7 @@ For more information about the Sesame console, click [http://rdf4j.org/sesame/2.
 === Debug Sesame workbench ===
 It is possible to see the log of sesame workbench going to the data directory [ADUNA_DATA]. 
 For Mac user this is located in  <pre>~/Library/Application Support/Aduna/OpenRDF\ Sesame/logs</pre>
-Change the log to DEBUG in <pre>~/Library/Application Support/Aduna//OpenRDF\ Sesame/conf/logback.xml</pre>
+Change the log to DEBUG in <pre>~/Library/Application Support/Aduna/OpenRDF\ Sesame/conf/logback.xml</pre>
+For Windows user the direcroty are in %APPDATA%\Aduna\OpenRDF Sesame, and for Linux users in $HOME/.aduna/openrdf-sesame.
 
 {{TracNotice|{{PAGENAME}}}}
