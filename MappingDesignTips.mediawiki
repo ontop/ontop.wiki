@@ -6,7 +6,7 @@
 
 ** Use the supported SQL language to avoid sub-queries: See [[ObdalibIssues#Databases_and_SQL | SQL Issues]]
 ** High selectivity:
-** Do join over key attributes. If your database don't have them, add them manually. See [[ ManualKeys | this]]
+** Do join over key attributes. If your database don't have them, add them manually.
 ** Use tables with Primary and Foreign Key: 
 ** Avoid redundant mappings. Try to use a minimal number of mappings.
 ** Do not use UNION in SQL, use multiple mappings instead.
@@ -29,7 +29,6 @@
 
 * You can force the creation of a sub-view by adding a DISTINCT. It is something cheaper to join with a SELECT DISTINCT sub-view than with a highly redundant multi-set.
 
- 
 == Ontology Design Tips ==
 
 * Avoid declaring properties  domain and  range  unless you have good foreign keys on your tables.
@@ -48,7 +47,7 @@
 * Define primary and foreign keys in your database.
 * Memory: set your database to use around 2/3 of available memory.
 * Disks: in most cases they are the  bottlenecks of database performance. If possible put your data on a faster disk. 
-* Indexes and Keys: create indexes in your SQL tables for columns that are used in JOINs and or WHERE clauses. Quest uses optimizations based mainly on primary keys. Indexes speed queries a lot. Use indexes where possible (when your data is more or less static, there are few inserts, or space is not an issue).
+* Indexes and Keys: create indexes in your SQL tables for columns that are used in JOINs and or WHERE clauses. Ontop uses optimizations based mainly on primary keys. Indexes speed queries a lot. Use indexes where possible (when your data is more or less static, there are few inserts, or space is not an issue).
 
 == Benchmarking Tips ==
 
@@ -58,8 +57,9 @@
 In particular, when you have a set of queries on which you would like to obtain maximal performance, here are the things that you can do:
 * analyze your queries, check which tables they use, see if the database uses indexes on the selected columns. This you can do by analyzing the [http://www.razorsql.com/docs/sql_explain.html query plan]. Copy the generated SQL query, prefix it with the keyword "EXPLAIN", and execute it over an SQL querying interface over the database. It will give you information about which indexes and keys it uses, and from here you can get a hint if you need to create a new, possibly combined index on the table columns.
 Example: having a database table about train logistics event ([[Example_iLog| iLog scenario]])
-{| border=1 class="simple"
+{| class="simple"
 ! ituevent 
+|-
 |  ID 
 |  ITUEventNumber 
 |  eventTime 
@@ -109,7 +109,7 @@ ORDER BY SUB_QVIEW.<tt>terminal</tt>
 * analyze the generated UCQ and SQL for unneccessary joins. First, the length of the query can make you suspicious that there are unnecessary fragments. Analyze your mappings, to see that for each class, object and data property you have only one mapping as a source of materialization, if possible. Be sure not to use joins inside the mappings.
 * keep a minimal number of mappings
 Example: having three tables
-{| border=1 class="simple"
+{| class="simple"
 ! Book 
 ! 
 ! Author 
@@ -146,18 +146,18 @@ When constructing the mappings, the URI-s contain the primary keys, i.e. the id-
 One can make for the table Books two mappings as follows:
 <pre>
 mappingId       Books
-target		<"&:;book/{$bid}/"> a :Book; :title $title . 
+target		:book/{bid} a :Book; :title "{title}" . 
 source		select bid, title from Book
 
 mappingId       Book has Author
-target		<"&:;book/{$bid}/"> :author <"&:;author/{$authorid}/">
+target		:book/{bid}/ :author :author/{authorid}
 source		select bid, authorID from Book
 </pre>
 
 OR one could compact the two mappings into one as follows:
 <pre>
 mappingId       Books
-target		<"&:;book/{$bid}/"> a :Book; :title $title; :author <"&:;author/{$authorid}/"> . 
+target		:book/{bid} a :Book; :title "{title}"; :author :author/{authorid} . 
 source		select bid, title, authorID from Book
 </pre>
 
