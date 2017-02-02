@@ -92,18 +92,18 @@ EXPLAIN
 SELECT *
 FROM (
 SELECT DISTINCT 
-   1 AS "terminalQuestType", NULL AS "terminalLang", CAST(CONCAT('http://www.semanticweb.org/ontologies/2011/10/iLogOntology.owl#terminal/',(CAST(QVIEW1.<tt>terminalID</tt> AS CHAR))) AS CHAR) AS <tt>terminal</tt>, 
-   1 AS "ituQuestType", NULL AS "ituLang", CAST(CONCAT('http://www.semanticweb.org/ontologies/2011/10/iLogOntology.owl#itu/',(CAST(QVIEW1.<tt>ITUID</tt> AS CHAR))) AS CHAR) AS <tt>itu</tt>
+   1 AS "terminalQuestType", NULL AS "terminalLang", CAST(CONCAT('http://www.semanticweb.org/ontologies/2011/10/iLogOntology.owl#terminal/',(CAST(QVIEW1.terminalID AS CHAR))) AS CHAR) AS terminal, 
+   1 AS "ituQuestType", NULL AS "ituLang", CAST(CONCAT('http://www.semanticweb.org/ontologies/2011/10/iLogOntology.owl#itu/',(CAST(QVIEW1.ITUID AS CHAR))) AS CHAR) AS itu
  FROM 
-<tt>ituevent</tt> QVIEW1
+ituevent QVIEW1
 WHERE 
-QVIEW1.<tt>ID</tt> IS NOT NULL AND
-QVIEW1.<tt>terminalID</tt> IS NOT NULL AND
-QVIEW1.<tt>ITUID</tt> IS NOT NULL AND
-QVIEW1.<tt>eventTime</tt> IS NOT NULL AND
-(QVIEW1.<tt>eventTime</tt> < '2011-11-12 00:00:00+00:00')
+QVIEW1.ID IS NOT NULL AND
+QVIEW1.terminalID IS NOT NULL AND
+QVIEW1.ITUID IS NOT NULL AND
+QVIEW1.eventTime IS NOT NULL AND
+(QVIEW1.eventTime < '2011-11-12 00:00:00+00:00')
 ) SUB_QVIEW
-ORDER BY SUB_QVIEW.<tt>terminal</tt>
+ORDER BY SUB_QVIEW.terminal
 </pre>
 
 * analyze the generated UCQ and SQL for unneccessary joins. First, the length of the query can make you suspicious that there are unnecessary fragments. Analyze your mappings, to see that for each class, object and data property you have only one mapping as a source of materialization, if possible. Be sure not to use joins inside the mappings.
