@@ -6,20 +6,10 @@ In the '''Virtual mode''' data is not given by means of '''individual assertions
 
 === Data source ===
 
-Data sources in Quest are relational databases accessed by means of JDBC connections. At the moment, Quest supports only 1 data source definition. Support for multiple sources will be added in the future.
-In each release of Quest we will add support for sources that do not provide these constructs. The specific roadmap for RDBMS support is as follows:
+Data sources in Quest are relational databases accessed by means of JDBC connections. Quest supports only 1 data source definition.
+In each release of Quest we will add support for sources that do not provide these constructs. We test our system to support RDBMS as MySQL, PostgreSQL, H2, DB2, Oracle, MSSQL.
 
-*MySQL. '''available'''
-*PostgreSQL. '''available'''
-*H2. '''available'''
-*DB2. '''available'''
-*Oracle. '''available'''
-*MSSQL. Only if requested by users.
-
-==== Using DB2 ====
-
-Using DB2 requires the DB2 Universal Driver, which can be downloaded from [http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm/Information+Management&product=ibm/Information+Management/IBM+Data+Server+Client+Packages&release=9.7.*&platform=All&function=fixId&fixids=*jdbc*&includeSupersedes=0 here]. The following is an example of the connection parameters for this driver:
-
+==== Example Using DB2 ====
 
 <pre>
 JDBC URL: jdbc:db2://192.168.8.130:50000/SAMPLE:currentSchema=DB2INST1;
@@ -28,25 +18,13 @@ Password: password
 Driver: com.ibm.db2.jcc.DB2Driver
 </pre>
 
-==== Using Oracle ====
-
-We have tested Oracle using the thin driver. The following is an example of the connection parameters for this driver:
-
-<pre>
-JDBC URL: jdbc:oracle:thin:@192.168.8.131:1521
-Username: user
-Password: password
-Driver: oracle.jdbc.driver.OracleDriver
-</pre>
-
-
 === Mappings in plain english ===
 
 Mappings in Quest are a pair of an SQL query over the data source (i.e., the ''source query'') and a query over the ontology (i.e., the ''target query'').
 
 The source query can be any SQL query. All attributes in the query signature must have a proper name, e.g., do not use the symbol "*" and if you use expressions, name these expressions (e.g., <tt>SELECT x + y AS column1 FROM ...</tt>).
 
-The target query is a conjunctive query with no constants whose arity has the same arity of the source query, and in which all variables appear in the head. More over, all atoms in the query's body are over Classes and Properties of the ontology and the atom in the head of the query is a predicate that is not mentioned in the ontology. 
+The target query is a conjunctive query with no constants whose arity has the same arity of the source query, and in which all variables appear in the head. Moreover, all atoms in the query's body are over Classes and Properties of the ontology and the atom in the head of the query is a predicate that is not mentioned in the ontology. 
 
 Example. Assume we have two tables in the database, i.e., <tt>employee</tt> with columns <tt>uri</tt>, <tt>name</tt> and <tt>project</tt> with columns <tt>personuri</tt>, <tt>projecturi</tt>. The table <tt>employee</tt> holds information about employee. The table <tt>project</tt> holds information about the projects in which employees work. If you ontology contained a Class <tt>Person</tt> a Object Property <tt>works-for</tt> and a Data property <tt>has-name</tt>, the following would be four valid mappings.
 
