@@ -20,7 +20,7 @@ Driver: com.ibm.db2.jcc.DB2Driver
 
 === Mappings in plain english ===
 
-Mappings in Quest are a pair of an SQL query over the data source (i.e., the ''source query'') and a query over the ontology (i.e., the ''target query'').
+Mappings in Ontop are a pair of an SQL query over the data source (i.e., the ''source query'') and a query over the ontology (i.e., the ''target query'').
 
 The source query can be any SQL query. All attributes in the query signature must have a proper name, e.g., do not use the symbol "*" and if you use expressions, name these expressions (e.g., <tt>SELECT x + y AS column1 FROM ...</tt>).
 
@@ -53,11 +53,11 @@ m7: SELECT uri FROM employee → q($uri) :- :Person($uri), :has-name($uri,$name)
 
 ==== Meaning of mappings ====
 
-In the following we that the default prefix <tt>:</tt> is defined as <http://ontology.org/example#>.
+In the following we that the default prefix <tt>:</tt> is defined as <code><http://ontology.org/example#></code>.
 
 The mappings of an OBDA model define ''virtual assertions'' that are used for reasoning, e.g., query answering. These virtual assertions are defined by the answers to the source queries in the mappings and the body of the target queries in the mappings. Unary atoms define virtual Class assertions (e.g., <tt>:indvidual1 rdf:type :Person</tt>), and binary atoms define virtual Object or Data Property assertions (e.g., <tt>:individual1 :has-father :individual2</tt>). We will use an example to clarify this idea. Asume that the data for person is as follows:
 
-{| border=1 class="simple"
+{| class="wikitable" style="text-align: left;"
 !
 ! employee 
 |- 
@@ -77,7 +77,7 @@ The mappings of an OBDA model define ''virtual assertions'' that are used for re
 
 and
 
-{| border=1 class="simple"
+{|class="wikitable" style="text-align: left;"
 !
 ! project 
 |- 
@@ -113,24 +113,23 @@ Note that these are virtual triples, they are never really generated and we pres
 
 ==== URI functions ====
 
-One of the most powerful features of mappings in Quest is the ability to define mappings for databases that do not hold object URI's. If your database has only data values and not URI, you can indicate Quest that it should construct a URI out of the values in your database using '''URI functions''' in the body of your target queries. A URI function is a term of the form 
+One of the most powerful features of mappings in Ontop is the ability to define mappings for databases that do not hold object URI's. If your database has only data values and not URI, you can indicate Quest that it should construct a URI out of the values in your database using '''URI functions''' in the body of your target queries. A URI function is a term of the form 
 <pre> 
 BASEURI($variable1,...,$variablen) 
 </pre> 
 We can use base URI function in any position where URIs can be used, i.e., in Class atoms, as the first and second terms of Object Property atoms, and as first term of Data Property atoms. Given an assignment <tt>"c1",...,"cn"</tt> for <tt>$variable1,...,$variablen</tt>, the URI constructed by a URI function is exactly: 
-<pre>
-{| border=1 class="simple"
-!</tt> "-" <tt>
-!</tt> "c1" <tt>
-!</tt> ... <tt>
-!</tt> "cn"
+
+{|class="simple"
+!<tt> "-" </tt>
+!<tt> "c1" </tt>
+!<tt> ... </tt>
+!<tt> "cn" </tt>
 |}
 
-</pre>
 
 To clarify the meaning of URI function we will modify the previous example. Assume now that our tables are <tt>employee</tt>, with column <tt>id</tt> and <tt>name</tt>, and <tt>project</tt> with columns <tt>personid, projectid</tt>. Let the data be as follows:
 
-{| border=1 class="simple"
+{| class="simple"
 !
 !employee 
 |- 
@@ -150,7 +149,7 @@ To clarify the meaning of URI function we will modify the previous example. Assu
 
 and
 
-{| border=1 class="simple"
+{| class="simple"
 !
 ! project
 |- 
@@ -179,31 +178,22 @@ m9: SELECT t1.id as id1, t2.projectid as id2
 ==== Creating new data with mappings ====
 
 In some cases, it might be useful to create data by means of the mappings. For example, you might have a data property <tt>:fullName</tt> and, in your database, three columns <tt>employeeuri</tt> <tt>firstname</tt> and <tt>lastname</tt>. Obviously, the data of this columns can be used to create <tt>:fullName</tt> triples, but we need to '''create data on the fly''' with SQL. In this case, we can use the string concatenation operation to create a full name out of the first name and last name. For example:
-<pre>
-{| border=1 class="simple"
+
+{| class="simple"
 ! ' ' 
 ! lastname AS fullname FROM mytable
 |}
-
+<pre>
 → q($personuri, $fullname) :- :fullName($personuri, $fullname)
 </pre>
 
 Since we do not restrict the SQL queries in the mappings, you can use any function that you see fit when creating this kind of mappings.
 
-'''Performance note''': Introducing data on-the-fly is ok for performance if no JOIN operations or WHERE clauses are applied to those values. Otherwise, the performance of query answering will degrade, severely if the volumes of data are high. If you absolutely must do this, then you should define FUNCTION INDEXES over your tables. Function indexes are indexes that are based on the result of an operation, most modern DBMS support these kind of indexes (sometimes with different names). The index you create must correspond to the operation that you introduced in your mapping.
-
-==== Restrictions ====
-
-*It is not possible to have mappings with URI functions and mappings without them in the same OBDA model. That is, either your database holds object URIs and none of your mappings use URI functions, or your database holds no object URIs and all your mappings use URI functions. We might relax this restriction in the future on user request.
-*All Classes and Properties mentioned in the target queries '''must appear in the Ontology'''.
-
-==== Typing ====
-
-At the moment, it is not possible to give fine grained types for the Literals that appear in the virtual triples and every Literal is assumed to be of type rdfs:Literal. In the near future we will extend typing support in the mappings to allow for more types, as well as for language tags.
+'''Performance note''': Introducing data on-the-fly is ok for performance if no JOIN operations or WHERE clauses are applied to those values. Otherwise, the performance of query answering will degrade, severely if the volumes of data are high. If you absolutely must do this, then you should define FUNCTION INDEXES over your tables. Function indexes are indexes that are based on the result of an operation, most modern DBMS support this kind of indexes (sometimes with different names). The index you create must correspond to the operation that you introduced in your mapping.
 
 === Data Integration and Non-RDBMS sources ===
 
-This responds to the question: '''Can I define multiple data sources in Quest?'''. It is not possible to do this. However, if you want to define multiple sources to be able to do '''data integration''' you can still do it using a database federation tool, e.g., Oracle's db_links. There is some tools that will even allow you to present non-RDBMS sources as if they were normal SQL databases.
+This response to the question: '''Can I define multiple data sources in Ontop?'''. It is not possible to do this. However, if you want to define multiple sources to be able to do '''data integration''' you can still do it using a database federation tool, e.g., Oracle's db_links. There are some tools that will even allow you to present non-RDBMS sources as if they were normal SQL databases.
 
 What you should do in this case is:
 *Define a virtual database schema with links to the tables of all the databases you want to integrate.
@@ -220,7 +210,7 @@ Performance of this setup depends on the capabilities of the data federation too
 Here we will add information about considerations to take while creating the mappings for a OBDA model to guarantee performance. Things we will discuss include:
 *NEVER use DISTINCT in a mapping.
 *NEVER use ORDER BY in a mapping.
-*Dont use UNION or UNION ALL in mappings, instead, add multiple mappings.
+*Don't use UNION or UNION ALL in mappings, instead, add multiple mappings.
 *'Tough' SQL queries 
 *Avoiding the generation of duplicate virtual data, i.e., do not add mapping for A/R with the same SQL or with SQL that is contained in the answers to the SQL of an existing mapping for A/R.
 *Avoiding the use of nesting in SQL queries in mappings.
