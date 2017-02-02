@@ -43,8 +43,7 @@ All [[ontopOBDAModel#Mapping_axioms| mappings]] are composed by a mappingID, a t
 
 [[attachments/ontopProMappingsTab/mapping-component.png | width=400px]]
 
-
-To create a new mapping In versions before 1.17 To create a new mapping  for a data source select first the data source, for the current version simply click the <code>+ Create</code> button. This will display the following dialog:
+To create a new mapping for a data source simply click the <code>+ Create</code> button.This will display the following dialog:
 
 [[attachments/ontopProMappingsTab/modify-mapping.png| width=400px]]
 
@@ -67,11 +66,11 @@ rdfs:    http://www.w3.org/2000/01/rdf-schema#
 :      YOUR_ONTOLOGYS_BASE_URI
 </pre>
 
-Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's '''Prefix Manager''' tab, all of these will be available for you to use in your mappings. 
+Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes, you may define any other prefixes in Protege's '''Prefix Manager''' tab, all of these will be available for you to use in your mappings. 
 
 === Managing mappings ===
 
-'''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double clicking on it, or selecting it and pressing the space bar.
+'''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double-clicking on it, or selecting it and pressing the space bar.
 
 '''Deleting mappings:''' To delete a mapping(s) you should select it and click <tt>BACKSPACE</tt> or <tt>DEL</tt>. Note that there is no undo function for this operation.
 
@@ -100,20 +99,20 @@ A '''filter''' is an expression that indicates which mappings to show. There are
 '''Searching'''. More sophisticated search is possible by creating the filter string manually. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
 
 Examples:
-<pre>
+
 *To find arbitrary string in the mapping list (the '''text''' expression is optional here).
-book, editor
+<code> book, editor </code>
 
 *To find mappings that has a mapping <tt>id</tt> "Book"
-id:Book
+<code> id:Book </code>
 
 *A combination of different filters.
-book, author; pred:name
-</pre>
+<code>book, author; pred:name </code>
+
 
 === Context menu ===
 
-A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
+A '''right click''' over the mapping list will bring out a list of operations that you can execute over your mapping. Included in these operations are:
 *'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
 
   [[attachments/ontopProMappingsTab/validate-sql.png| width=400px]]
