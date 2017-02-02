@@ -29,7 +29,7 @@ By default the " character can be used to enclose string literals just like ', w
 in ANSI_QUOTES mode the " character can be used to enclose identifiers just like ` .
 
 ==== What is the mapping syntax?====
-To learn the [[ObdalibQuestMappinglanguage| mapping language]].
+To learn the [[ontopOBDAModel| mapping language]].
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
 
 ====How can I start using -ontop-?====
