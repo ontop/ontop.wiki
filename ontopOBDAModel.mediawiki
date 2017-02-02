@@ -52,7 +52,7 @@ target        <http://example.org/object-{id}> rdf:type :Employee; :name {name}^
 
 More specifically, a mapping axiom generates one set of RDF triples for each result row returned by the source query. The triples are created by replacing the placeholders in the target (<code>{id}</code> and <code>{name}</code>) with the values from the row.  For example, if the answer to the source query were:
 
-{| border=1 class="simple"
+{| class="simple"
 ! id 
 ! name 
 |- 
