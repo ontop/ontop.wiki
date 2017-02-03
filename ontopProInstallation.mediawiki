@@ -1,27 +1,28 @@
 __TOC__
 
-= Ontop 1.17 =
-
 == Requirements ==
 
 * Java Runtime Environment version 1.8.x ('''JRE 1.8'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
-* '''Protégé version 5'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
+* '''Protégé version 5'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend following [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
 
-== Bundle installation ==
+==Installation==
+=== Bundle installation ===
 
-You can download a pre-bundled copy of Protege 5 directly from our download site. To use this package simply unzip it and execute the <tt>run.sh</tt> if you are running Linux/Mac or <tt>run.bat</tt> on windows. '''In windows you must run Protege with ADMIN privileges.'''
+You can download a pre-bundled copy of Protege 5 directly from  [https://sourceforge.net/projects/ontop4obda/files/ our download site]. Select the latest version of ontop available and search for ontop-protege-bundle-xxx.zip. To use this package simply unzip it and execute the <tt>run.sh</tt> if you are running Linux/Mac or <tt>run.bat</tt> on windows. '''In windows you must run Protege with ADMIN privileges.'''
 
 If you choose this option you can skip to the JDBC Driver setup.
 
-== Manual installation and update==
+=== Installation or update of ontop plugin ===
+Ontop protege plugin is available on the official Protege Plugin Repository.
+To install or update Ontop OBDA Protege Plugin, start Protege. If you have the automatic check for updates on startup on, you can select the ontop plugin between the suggested plugins. Otherwise, from the menu bar select File -> Check for plugins... and Select the ontop plugin. If ontop is not visible between the available plugins you already have the latest version installed.
 
-#Unzip the package you downloaded from [https://sourceforge.net/projects/ontop4obda/files/ our download site].
-#Copy the three JAR files (ontopPro, and 2 JDBC jars) into the '''plugins''' folder of your Protege installation?
-#Re-start protege (always use the run.sh or run.bat scripts).
+=== Manual installation and update (no more recommended)===
 
-If everything went fine you should see a new menu called "ontop" in Protege, as in the picture.
+#Unzip the package it.unibz.inf.ontop.protege-xxx.jar you downloaded from [https://sourceforge.net/projects/ontop4obda/files/ our download site].
+#Copy the JAR file  into the '''plugins''' folder of your Protege installation.
+#Re-start Protege (always use the run.sh or run.bat scripts).
 
-[[attachments/ObdalibPluginMenu/obda-import-owl.png]]
+If everything went fine you should see a new menu called "ontop" in Protege.
 
 If you are '''updating''' your copy of -ontopPro- simply remove the old version jars and replace them with the new ones.
 
@@ -47,63 +48,39 @@ If everything went fine you should see a dialog like the one in the screenshot.
 
 == Open Ontop Tabs ==
 
-Open Protege's Window Menu, and activate the ontop tabs
+Open Protege's Window Menu, and activate the ontop tabs.
 
 [[attachments/ObdalibPluginInstallation/ontopPro-tabs.png]]
 
 -------------------------
 
-= Ontop 1.15 and earlier =
+= Ontop 1.16 and earlier =
 
 == Requirements ==
 
 * Java Runtime Environment version 1.7.x ('''JRE 1.7'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
 * '''Protégé version 4.1 or 4.2'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
-* '''The JDBC Plugins for Protege'''. See below.
 
-== Bundle installation ==
+==Installation==
+=== Bundle installation ===
 
-You can download a pre-bundled copy of Protege 4.2 directly from our download site. To use this package simply unzip it and execute the <tt>run.sh</tt> if you are running Linux/Mac or <tt>run.bat</tt> on windows. '''In windows you must run Protege with ADMIN privileges'''
+You can download a pre-bundled copy of Protege 5 directly from  [https://sourceforge.net/projects/ontop4obda/files/ our download site]. Select the latest version of ontop available and search for ontop-protege-bundle-xxx.zip. To use this package simply unzip it and execute the <tt>run.sh</tt> if you are running Linux/Mac or <tt>run.bat</tt> on windows. '''In windows you must run Protege with ADMIN privileges'''
 
 If you choose this option you can skip to the JDBC Driver setup.
 
-== Manual installation and update==
+=== Manual installation and update===
 
-#Unzip the package you downloaded from [https://sourceforge.net/projects/ontop4obda/files/ our download site].
-#Copy the three JAR files (ontopPro, and 2 JDBC jars) into the '''plugins''' folder of your Protege installation?
+#Unzip the package it.unibz.inf.ontop.protege-xxx.jar you downloaded from [https://sourceforge.net/projects/ontop4obda/files/ our download site].
+#Copy the three JAR files (ontopPro, and 2 JDBC jars) into the '''plugins''' folder of your Protege installation
 #Re-start protege (always use the run.sh or run.bat scripts).
 
-If everything went fine you should see a new menu called "ontop" in Protege, as in the picture.
-
-[[attachments/ObdalibPluginMenu/obda-import-owl.png]]
+If everything went fine you should see a new menu called "ontop" in Protege.
 
 If you are '''updating''' your copy of -ontopPro- simply remove the old version jars and replace them with the new ones.
 
 <blockquote>'''
 It is recommended to '''start protege using the run.sh or run.bat''' scripts, so that you can see the log messages printed by the plugin. They will help you debug in case of problems.
 '''</blockquote>
-
-== Setting up the JDBC Drivers in Protege ==
-
-This is required in order to use Quest, query using SPARQL and other features of -ontop-. Please also read the [[ObdalibPluginJDBC| JDBC information page]] we have setup to learn about JDBC, download JDBC drivers and find out about JDBC connections.
-
-Adding a new JDBC Driver
-* Open Protege's Preference panel ('''Windows'''  and '''Linux''' : ''Files > Preferences...'', '''MacOS''' : ''Protege > Preferences...'') and go to the "JDBC Drives" tab.
-* Add a new entry. 
-* Type a description (e.g., 'PostgreSQL JDBC Driver')
-* Type the driver's class string (e.g., <tt>org.postgresql.Driver</tt>)
-* Type or select the location of the driver's JAR file in your system (e.g., <tt>/mariano/jdbc-drivers/postgresql-8.4-701.jdbc4.jar</tt>).
-* Click "OK" 
-
-If everything went fine you should see a dialog like the one in the screenshot.
-
-[[attachments/ObdalibPluginInstallation/ontoppro-jdbc-ok.png]]
-
-== Open Ontop Tabs ==
-
-Open Protege's Window Menu, and activate the ontop tabs
-
-[[attachments/ObdalibPluginInstallation/ontopPro-tabs.png]]
 
 
 {{TracNotice|{{PAGENAME}}}}
