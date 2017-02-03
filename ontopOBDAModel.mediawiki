@@ -130,7 +130,7 @@ For a full picture of the features and limitations of the mapping language, plea
 
 === Serialization of OBDA Model ===
 
-An important aspect of creating an OBDA model is being able to document, version and persist it. To do this, [[ontopProUserManual| -ontopPro-]] and -ontopCore- allow you to serialize your OBDA model into '''.obda''' files, that you can later reuse with -ontopPro- or directly with Quest. For more information on the OBDA file format refer [[OBDAFileFormat| here]].
+An important aspect of creating an OBDA model is being able to document, version and persist it. To do this, [[ontopProUserManual| -ontopPro-]] and -ontopCore- allow you to serialize your OBDA model into '''.obda''' files, that you can later reuse with -ontopPro- or directly with Ontop. For more information on the OBDA file format refer [[OBDAFileFormat| here]].
 
 
 
