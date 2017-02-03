@@ -33,7 +33,7 @@ To learn the [[ontopOBDAModel| mapping language]].
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
 
 ====How can I start using -ontop-?====
-We recommend to Start following easy examples. See the [https://github.com/ontop/ontop/wiki#start-here| Start here] section.
+We recommend to Start following easy examples. See the [https://github.com/ontop/ontop/wiki#start-here| Start here] section of our wiki.
 
 ==== How Do I use ontop together with Protege?====
 See this [[ontopProUserManual| page]].
