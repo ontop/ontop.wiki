@@ -10,7 +10,7 @@ The following is a list of tutorials that will introduce you to the core ideas b
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
 * [[OntopCLI| Run Ontop fast and easy from command line]]
 
-Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' (in Protégé 4.x)
+Making mapping and querying with SPARQL with '''-ontopPro-''' 
 * [[ontopOBDAModel#Mapping_axioms| -ontop-'s mapping syntax]]. An explanation of mappings in ontop
 * [[SimpleHelloWorldTutorial| Tutorial: Hello World!]] '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>[[OBDAFileFormat| *.obda]]</tt> and <tt>[[OBDAQueryFileFormat| *.q]]</tt> files, making queries using SPARQL.
 * [[BookTutorial| Tutorial: Mapping a database to an ontology]]. '''Key concepts''': creating complex mappings, utilizing a reasoner for inferences w.r.t. hierarchies, making more queries using SPARQL.
