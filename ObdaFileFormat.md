@@ -13,16 +13,7 @@ An OBDA file in full skeleton:
 [MappingDeclaration] @collection [[
 ...
 ]]
-
-[SourceDeclaration]
-...
-
-[MappingDeclaration] @collection [[
-...
-]]
 ```
-
-**Note**: The <tt>[SourceDeclaration]</tt> and <tt>[MappingDeclaration]</tt> sections are repeatable if users have multiple datasources (as shown in the example above). Using -ontop- with quest in virtual mode, only one datasource is accepted. 
 
 The detail of the specification is as follows:
 
@@ -99,7 +90,7 @@ source»  »  SELECT
 </pre>
 
 **Note**: There should not be any extra lines at the end of the document before ]].
-Otherwise it cause an exception.
+Otherwise it causes an exception.
 |}
 
 It is possible to compact more mappings:
