@@ -60,7 +60,7 @@ If the term in the `Object node` is a literal we return a '''data property''', i
 
 == Compact form ==
 
-Turtle syntax allows writing down an RDF graph in a compact textual form. A set of triples sharing the same subject can be written as a '''predicate list''', where the pairs predicate-object are separated using '''semicolon''' <code>:</code>, while a set of triples sharing the same subject and predicate can be written as an '''object list''', where objects are separated using '''comma''' <code>,</code>. 
+Turtle syntax allows writing down an RDF graph in a compact textual form. A set of triples sharing the same subject can be written as a '''predicate list''', where the pairs predicate-object are separated using '''semicolon''' <code>;</code>, while a set of triples sharing the same subject and predicate can be written as an '''object list''', where objects are separated using '''comma''' <code>,</code>. 
 
 === Predicate list ===
 
