@@ -112,7 +112,7 @@ the following connection string (replace with your server, port and database)
 jdbc:mysql://myserver:port/mydatabase?sessionVariables=sql_mode='ANSI'
 </pre>
 
-More information, including all possible connection properties, [http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-configuration-properties.html can be found here].
+More information, including all possible connection properties, [https://dev.mysql.com/doc/connector-j/5.1/en/ can be found here].
 
 ==== PostgreSQL ====
 
