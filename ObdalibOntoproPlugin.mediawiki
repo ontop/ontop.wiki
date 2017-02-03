@@ -1,0 +1,1 @@
+See [[ ontopProUserManual | how to use ontop with Protege ]]  and follow [ https://github.com/ontop/ontop/wiki/Easy-Tutorial%3A-Using-Ontop-from-Protege our easy tutorial  ].
