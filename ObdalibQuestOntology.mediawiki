@@ -31,7 +31,6 @@ We support:
 
 Currently we don't support any of the axiomatic triples of the RDFS regime. We also handle bnodes as simple URIs, e.g., no graph scope. List, Collections and other RDF(S) features are handled as simple triples.
 
-=== What can you do with OWL 2 QL/RDFS inference? ===
 
 
 
