@@ -15,7 +15,7 @@ Go to the <code>ontop Mappings</code> tab and add a new data source by pressing 
 
 If you are running the H2 database, fill the fields as follows:
 
-* Connection URL: <code>jdbc:h2:tcp://localhost/books;DATABASE_TO_UPPER=FALSE</code>
+* Connection URL: <code>jdbc:h2:tcp://localhost/./books</code>
 * Database Username: <code>sa</code>
 * Database Password: <code></code>(note, the password is stored uncrypted in the .obda file)
 * Driver class: <code>org.h2.Driver</code>
