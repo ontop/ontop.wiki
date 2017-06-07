@@ -24,7 +24,7 @@ Then add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC 
 
 * Description: <code>h2 jdbc driver</code> (you can give any name)
 * Class Name: <code>org.h2.Driver</code>
-* Driver File (jar): <code>.../h2folder/h2-1.3.168.jar</code> (the path to the jar file in the H2 folder) 
+* Driver File (jar): <code>.../h2folder/h2-1.4.190.jar</code> (the path to the jar file in the H2 folder) 
 
 If you are using a different database server, refer to <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">this page</a> for more information on how to configure a data source (you will need a different <code>Connection URL</code>, <code>Driver class</code> and a different JDBC driver for database systems different from H2). 
 
