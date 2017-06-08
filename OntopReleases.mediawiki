@@ -1,6 +1,25 @@
 == Ontop Releases ==
 
 __TOC__
+<a name="v1.18.1"></a>
+=== ... ::  Version 1.18.1 ===
+* Improvement in SPARQL parser
+* Return a correct extension for files in ontop cli materializer (issue #145)
+* Materialize support non-http resource uris
+
+* Bug Fixes
+** Small fixes in cli (issues #127, #141)
+** PostgreSQL JDBC driver fix for quotation marks
+** Remove unknown property warning for owl:sameAs
+** Remove duplicate annotations during materialization (issues #183 #186)
+** Generate different file names for properties and classes during materialization with separate files (issue #165) 
+** R2RML
+*** Small changes in api
+*** Fix R2RML import of SQL query (issue #182)
+*** Fix export from OBDA mapping to R2RML (issues #158 #159 #160)
+** Fix in SPARQL use of filter and values with a IRI (issue #191)
+** Fix handling of mysql metadata with lower_case_table_names setting on (issue #192)
+
 <a name="v1.18.0"></a>
 === May 26, 2016 ::  Version 1.18.0 ===
 * Protege
