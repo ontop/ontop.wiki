@@ -3,7 +3,6 @@
 __TOC__
 <a name="v1.18.1"></a>
 === ... ::  Version 1.18.1 ===
-* Improvement in SPARQL parser
 * Return a correct extension for files in ontop cli materializer (issue #145)
 * Materialize support non-http resource uris
 
