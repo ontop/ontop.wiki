@@ -68,6 +68,8 @@ https://oss.sonatype.org
 
 * Update [[Home]] and [[OntopReleases]] of this GitHub Wiki
 
+* Update ontop-api-examples
+
 * Send release emails to several mail lists
 
 ### Prepare for next development iteration
