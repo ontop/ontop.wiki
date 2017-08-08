@@ -37,4 +37,3 @@ All the queries defined in the query manager will be saved in the <tt>.q</tt> fi
 
 
 
-{{TracNotice|{{PAGENAME}}}}
