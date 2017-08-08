@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 # Proposals
 
 Here we are collecting ideas about new names for Ontop 2.0.
@@ -72,4 +74,3 @@ Here we are collecting ideas about new names for Ontop 2.0.
 ## Native Query Generation
 
 - [ ] NativeQueryGenerator.generateSourceQuery() -> NativeQueryGenerator.generateNativeQuery()
-

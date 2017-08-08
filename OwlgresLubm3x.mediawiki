@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Owlgres ==
 
 Owlgres is a prototype of an Triple Store/SPARQL end-point that uses query rewriting technology to support OWL 2 QL semantics. Developed stopped to focus on the development of Stardog, Clark & Parsia native store that imports technology from Owlgres. Rome reported that Owlgres is incomplete w.r.t.<br> DL-Lite formal semantics because it doesn't rewrite with respect to existential. This is still compatible with the "official" SPARQL semantics over OWL 2 QL ontologies since they removed existential variables. 

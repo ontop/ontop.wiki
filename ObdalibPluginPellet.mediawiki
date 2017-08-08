@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 == Description ==
 The OBDAlib Pellet Connector Plugin for Protégé 4 provides the infrastructure to issue SPARQL queries directly to the Pellet Reasoner (version 2.2.2) using the OBDA Query Tab of the [[QuontoQuickstartguide| OBDA plugin]]. 

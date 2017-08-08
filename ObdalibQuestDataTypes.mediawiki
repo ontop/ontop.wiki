@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Data Types in OBDA System ==
 
 Ontop supports data-typing in query answering. Currently, the reasoner can handle seven primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DECIMAL, DATE-TIME and BOOLEAN.

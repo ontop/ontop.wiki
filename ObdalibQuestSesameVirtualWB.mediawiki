@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 # Setting up a Quest Virtual RDF Repository using the Sesame Workbench
 
 * Make sure your server is running (Apache Tomcat, Jetty or other)

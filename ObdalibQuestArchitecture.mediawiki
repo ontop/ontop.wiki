@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 This page describe the core architecture of the Quest system (not including OWLAPI, QuestDB or QuestSesame). The description concerns Quest in virtual and classic modes. 
 
 == Core architecture ==

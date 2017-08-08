@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 ==Bug report==
 
 If you are sure you found a bug, use [https://github.com/ontop/ontop/issues GitHub Issues] to submit the report; otherwise, start a discussion in the [https://groups.google.com/d/forum/ontop4obda mailing list].

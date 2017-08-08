@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__
 
 Using Quest as a SPARQL endpoint requires to webserver to run [http://www.openrdf.org/doc/sesame2/users/ch06.html Sesame Workbench] and some extra setup to install Quest. There are three ways to do this which we now list. Please try the first options first, these are the easiest ones. 

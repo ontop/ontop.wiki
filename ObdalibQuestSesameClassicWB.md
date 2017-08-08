@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 
 # Setting up a Quest Classic In-memory RDF Repository using Sesame Workbench 
 

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__
 
 This page contains information about our experimentation with the Semantic Index technique and the data from the Resource Index. This page will be updated with more data about his experimentation as soon as it becomes available. Future directions of this experimentation include the use of alternative DBMS, i.e., PostgreSQL and MySQL; experimentation with redundancy elimination in the data; experimentation with performance with advanced RDBMS optimizations such as table partitioning.

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 === Using functors to limit the interaction of mappings ===
 

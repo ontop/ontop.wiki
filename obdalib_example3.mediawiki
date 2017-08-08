@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 <pre>
 import inf.unibz.it.obda.owlapi.OWLAPIController;
 import inf.unibz.it.obda.owlapi.sparql.SPARQLPrefixBuilder;

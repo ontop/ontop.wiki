@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 * Example in Google
 
 <pre>

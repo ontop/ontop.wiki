@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 How to update the version number 
 
 ## Update Version number 

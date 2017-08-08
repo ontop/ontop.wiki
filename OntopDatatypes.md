@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 # Types in Ontop
 
 ## OWL2QL Datatypes

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == OBDA Model ==
 
 A central notion in -ontop- is that of '''OBDA model'''. An OBDA model is a specification of how the data in a data source is related to the vocabulary of an OWL or an RDFS ontology. An OBDA model is composed by a set of '''data source declarations''' and a set of '''mappings axioms'''. 

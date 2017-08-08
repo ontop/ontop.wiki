@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 ==Multischema==
 
 Some databases have "Schemas" which can be used to separate the database into different namespaces. The schema is used as a prefix to the object name. For example, in postgres, the table "animals" in schema "zoo" can be accessed by the identifier "animals.zoo". The prefix is unnecessary when accessing the current / default schema. 

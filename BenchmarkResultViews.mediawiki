@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Benchmark Result Views ==
 
 Six views are used to populate the measures used in the result analysis (see table below).

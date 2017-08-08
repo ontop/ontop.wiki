@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 The following page contains test cases for the SemanticIndex algorithm.
 
 

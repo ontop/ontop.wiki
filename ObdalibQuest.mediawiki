@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 === Quest ===
 
 Quest is the SPARQL engine that supports RDFS and OWL 2 QL entailment regimes inside Ontop. 

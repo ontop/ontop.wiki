@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 The following is a description of the tools that we use for the development of --ontop-- and related systems.
 
 == Maven ==

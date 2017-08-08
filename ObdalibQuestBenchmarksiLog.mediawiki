@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == iLog Benchmark Scenario Performance == 
 
 Since our system doesn't support <tt>xsd:date</tt>, all casts in the original queries to <tt>xsd:date</tt> were removed or replaced by <tt>xsd:dateTime</tt>. 

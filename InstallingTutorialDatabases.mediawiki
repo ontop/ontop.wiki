@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__ 
 
 == Setting up the tutorial databases ==

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Installing Quest using the provided libraries ==
 
 In order to install Quest in your project you only have to add some dependencies to your build path. Follow the steps:

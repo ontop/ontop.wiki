@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 Ontop offers many different preferences for users to configure it considering their needs. Ontop can be configured both from the Protege plugin and from the source code. 
 
 ### Configure Ontop from the Protege Plugin 

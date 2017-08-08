@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == MySQL parameters ==
 
 For the benchmark tests we use as base the default values from the <tt>my-huge.cnf</tt> configuration that comes with MySQL server. Additionally we modified the following parameters:

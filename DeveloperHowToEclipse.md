@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 # How to use Eclipse to develop Ontop Project
 
 ## Prerequisites
@@ -14,4 +16,3 @@
 $ git clone https://github.com/ontop/ontop.git
 ```
 *  In eclipse, use Menu `File` -> `Import` -> `Existing Maven Projects` to import the project
-

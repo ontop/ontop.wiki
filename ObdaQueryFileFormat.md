@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 ## OBDA Query File Structure 
 
 Starting from version 1.7 (build 1599), -ontop- introduces a new format of query text file with the extension <tt>.q</tt>.

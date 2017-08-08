@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__
 
 The '''OBDA query''' tab allows you to query Quest using SPARQL. 

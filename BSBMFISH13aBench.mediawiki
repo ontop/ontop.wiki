@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__
 
 The full datasets for these tests can be found at: https://drive.google.com/folderview?id=0B4DXwrYLJ2lvNXlpa3VhR0dxTzA&usp=sharing

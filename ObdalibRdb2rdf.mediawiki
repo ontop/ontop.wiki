@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == R2RML - The RDB2RDF Mapping Language ==
 
 __TOC__ 

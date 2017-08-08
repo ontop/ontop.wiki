@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Data Federation (Part 2) ==
 
 __TOC__ 
@@ -113,4 +115,3 @@ Check the Resources section below to compare your work.
 === References ===
 
 #[https://community.jboss.org/wiki/TextToTableWithTeiid Community Wiki: Text to Table with Teiid]
-

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Meta Mapping ==
 Meta Mapping is a feature introduced in -ontop- 1.9. This feature allows users to put variables in the target of mapping without restriction. This implies that class and property names can be loaded from the database dynamically with meta mapping. For example, the following mapping, which was invalid before as a normal mapping, is now a valid meta mapping.
 

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 == Ontology Language in Quest ==
 

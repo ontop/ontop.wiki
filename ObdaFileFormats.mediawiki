@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == OBDA and Q File Formats ==
 
 -ontop- version 1.7 (build 1599) introduces a new [[ObdaFileFormat| OBDA]] and a new [[ObdaQueryFileFormat| Query]] file formats. Before this version, the OBDA file contained both ''the OBDA model'' and ''saved queries''. However, it has been decided to have the two things separate in the new -ontop- version.

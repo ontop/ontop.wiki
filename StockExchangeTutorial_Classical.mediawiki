@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Stock Exchange in Classic Mode ==
 
 [[ObdalibPluginTutorial| << Back to Tutorial Index]]

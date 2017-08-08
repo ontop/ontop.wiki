@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Quest Troubleshooting ==
 
 ==== I want to debug the reasoner but the message log doesn't provide a complete information. How do I change it? ====

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 === Introduction ===
 
 To generate all the tests described in the previous page, we created a small program called <tt>TestFileGenerator.java</tt>. It generates different scenarios as JUnit test cases. The program can be found in the <tt>reformulation-core</tt> project in the package <tt>org.obda.reformulation.dllite.tests</tt>. An important note: this program requires an input text file that contains the tables of DL-Lite query answering. 

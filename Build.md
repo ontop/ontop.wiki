@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 How to build Ontop Bundles
 ==========================
 

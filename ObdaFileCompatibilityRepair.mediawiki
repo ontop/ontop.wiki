@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == OBDA File Compatibility Repair (v1.2) ==
 
 The ''OBDA File Compatibility Repair'' (OFCR; ''Officer'') is a small utility tool that is used to convert the old version of 
