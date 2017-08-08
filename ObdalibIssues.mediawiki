@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 = Known Issues =
 
 In the following we present in a categorized manner the remaining open issues the user has to be aware of:
@@ -166,7 +168,7 @@ a language tag then the language tag will   be parsed out of the lexical value. 
 
 Thus, if one expects such symbols in an object property the best solutions are:
 1) cast the object to string in the mapping
-2) replace the @ in the query with \u0040.
+2) replace the @ in the query with @.
 
 
 === Quest ===

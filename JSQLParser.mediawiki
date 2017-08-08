@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 ==SQLParser==
 The parser used is [https://github.com/JSQLParser/JSqlParser JSQLParser] Version 0.9
 

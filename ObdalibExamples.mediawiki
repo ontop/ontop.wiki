@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Examples == 
 
 * [[Example_BSBM| BSBM scenario]]

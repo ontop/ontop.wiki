@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 In the development of Ontop project, we follow the git-workflow:
 
 http://nvie.com/posts/a-successful-git-branching-model/

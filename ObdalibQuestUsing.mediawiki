@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 == Using Quest Reasoner ==
 
@@ -10,4 +12,3 @@ Quest is included in the OBDA Plugin package. If you installed the OBDA Plugin, 
 It is important to configure the mode in which Quest is supposed to work, e.g., virtual or classic. To do that, use the Quest tab in Protege's preferences. You can get to the Protege's Preference Dialog by going into the main menu of Protege and clicking "Preferences". You should see the dialog shown next. An explanation of each of the configuration parameters is described in the [[ObdalibQuestConfiguration| Configuration Documentation]].
 
 [[attachments/ObdalibQuestUsing/quest-preference.png| 420px| margin-left=20)]]
-

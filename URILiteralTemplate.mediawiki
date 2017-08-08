@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 Here we explain the syntax of URI and literal templates used in the target of the [[ontopOBDAModel#Mapping_axioms| mapping axioms]] of an [[ontopOBDAModel| OBDA model]].
 
 == URI Template ==
@@ -119,4 +121,3 @@ target        :BID_{id} :title {title}@{lang} .
 ===Literals retrieved from DB columns===
 
 When the column of the database is considered as an rdfs:Literal it can be written as <code>"{col}"</code>, that is equivalent to <code>{col}^^rdfs:Literal</code> .
-

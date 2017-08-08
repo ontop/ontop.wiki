@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 <pre>
 import java.net.URI;
 import org.semanticweb.owl.model.OWLOntology;

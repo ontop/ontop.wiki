@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 = prerequisites =
 
 * Git: http://git-scm.com/

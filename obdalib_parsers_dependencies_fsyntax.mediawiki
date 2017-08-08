@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Dependency Assertion ==
 
 There are three types of dependency assertion supported in the API:

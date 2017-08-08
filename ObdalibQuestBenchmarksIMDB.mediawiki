@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == IMDB Benchmark scenario performance == 
 
 Note that the MO-IMDB scenario is  challenging one given that the mappings used are relatively complex. Our algorithms still have some issues optimizing of the generated queries.  We expect these numbers to improve with each release of the system, as we improve our optimisation techniques.
@@ -138,6 +140,3 @@ The following tables give you the performance values that we obtained running th
 |  Q1 
 |  914 
 |}
-
-
-

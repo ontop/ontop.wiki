@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Installing Teiid ==
 
 WARNING! This page is deprecated. See [[Teiid]] instead.

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 === Multiple DBs, XML, XSLs, CSV, etc. ===
 Integrating data with '''-ontop-''' and data federation tools (Teiid). Mapping non-RDBMS sources (e.g., Excel, CSV, XML, etc.)

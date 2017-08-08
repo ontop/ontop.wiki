@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Database Engines ==
 
 Quest supports connections to any JDBC enabled database. '''Only one data source''' is allowed in Quest, if you have an OBDA file in which more than 1 datasources are defined, Quest will generate an exception. For integration of data from multiple databases see the section '''Virtual mode'''

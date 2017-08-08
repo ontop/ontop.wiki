@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == ISWC 2013 Paper 2 Benchmark Details ==
 
 This page presents the test configurations and the detailed results in the paper submitted for ISWC 2013 entitled: "Ontology-Based Data Access: Ontop of Databases".

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Embedded Query (a.k.a. EQL-Lite, Epistemic Query) ==
 
 A powerful feature of Quest is the support for embedded queries, i.e., general SQL queries that use '''embedded SPARQL or UCQ queries''' as tables in the FROM clause of the SQL query. The SQL is not restricted, and any SQL constructs allowed by the RDBMS that you use are supported. The embedded SPARQL or UCQ queries are restricted as described in the previous sections.

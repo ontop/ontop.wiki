@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 Allowing SQL REPLACE in the source sql brings some issues. 
 
 - A nested combination of replace statements is commonly not injective. This can lead to uri-collisions. Probably this will be up to the mapping editor to make sure this will not be a problem.

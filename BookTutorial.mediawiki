@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__ 
 
 == Book Publication ==
@@ -333,5 +335,3 @@ Both queries are equivalent. However, we trimmed the latter query.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.obda exampleBooks.obda]. The OBDA file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.q exampleBooks.q]. The Q file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql books.sql]. The data source.
-
-

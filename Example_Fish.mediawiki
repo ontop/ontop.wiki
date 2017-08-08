@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == FishMark scenario ==
 
 [http://owl.cs.manchester.ac.uk/fishmark/ FishMark] is a multi-purpose benchmarking scenario using FishBase, a MySQL backed data collection about fish. It is designed to measure performance of several data stores, and generated randomized queries.

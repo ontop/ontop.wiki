@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == SPARQL Query ==
 
 At the moment, Quest supports a restricted form of [[http://www.w3.org/TR/rdf-sparql-query/ SPARQL 1.0]] queries. 

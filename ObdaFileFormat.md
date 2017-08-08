@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 ## OBDA File Structure 
 
 Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA text file which users can edit by hand.

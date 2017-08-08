@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 <pre>
 import inf.unibz.it.dl.domain.NamedConcept;
 import inf.unibz.it.dl.domain.ObjectProperty;

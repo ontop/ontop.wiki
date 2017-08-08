@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 == Direct Query ==
 

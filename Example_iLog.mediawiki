@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == iLog Ontology scenario ==
 
 This test case presents an Intermodal Logistics System (ILS), which deals with the shipping, storing and recieving of goods packaged in Intermodal Tranport Units (ITU). The transportation is carried out on rail and road transport, with terminals able to handle ITU-s fast. More information can be found on the website [http://www.mind-lab.it/~gcicala/isf2012/index.html here]. OBDA provides this scenario the information system to monitor and manage the logistic network and operations.

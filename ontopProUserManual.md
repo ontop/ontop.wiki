@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 In this page you will find information about the -ontopPro- plugin for Protege and its features. The plugin is being actively developed, so if you notice any inconsistencies of this documentation with the current version of the plugin, or you would like to know more information about specific topics, please feel free to contact us.
 
 ### -ontopPro- Plugin for Protege

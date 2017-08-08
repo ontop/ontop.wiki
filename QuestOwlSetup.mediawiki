@@ -1,2 +1,3 @@
-We recommend the user [[Ontopmaven| use ontop dependencies as maven libraries]]. 
+''valid for Ontop Version 1''
 
+We recommend the user [[Ontopmaven| use ontop dependencies as maven libraries]]. 

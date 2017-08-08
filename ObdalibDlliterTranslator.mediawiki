@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == OWLAPI 2.0 to OBDALib-DLLiter ==
 
 Now we describe the translation from OWLAPI 2 objects into internal objects

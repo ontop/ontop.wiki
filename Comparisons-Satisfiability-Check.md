@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 The code for this feature resides in the packages **ontop-reformulation-core**, mainly in the class `it.unibz.krdb.obda.owlrefplatform.core.unfolding.ComparisonsSatisfiability`, and in **ontop-quest-owlapi3**, where there are some test cases.
 
 ### The unfolding

@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 Download the [BSBM tools](http://sourceforge.net/projects/bsbmtools/) and goes into its root directory.
 
 Generating data needed by the query mixer:

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 ==Empty Entities Checker ==
 
 Using Quest, given an ontology which is connected to a database via mappings, we can know which are its empty concepts and roles, empty entities that are no populated to anything.

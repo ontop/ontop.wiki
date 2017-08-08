@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 '''This page is DEPRECATED. Please check [[DeveloperHowToEclipse | How to Use Eclipse]], [[OntopMaven | How to Use Ontop as Maven Dependency]] and [[ObdalibPluginDebug | How to Debug Protege Plugin]] instead'''
 
 

@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 # How to debug Jetty with Sesame plugin in IntelliJ Idea
 
 This page describe debug Jetty with Sesame plugin in IntelliJ Idea

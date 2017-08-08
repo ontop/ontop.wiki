@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Run onTop Tests On Server ==
 
 ==== Step 1: Check out a clean copy of the onTop project from the repository ====

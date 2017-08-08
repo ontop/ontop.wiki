@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
 So far we have talked about OBDA models and practiced querying these models on-the-fly using Quest in '''Virtual OBDA mode''', . However, this is not the only way to query OBDA models, or the only way to use Quest. We distinguish two core ways to deal with OBDA, what we call '''classic OBDA''' and '''virtual OBDA''', now we will elaborate on both of these topics.
 

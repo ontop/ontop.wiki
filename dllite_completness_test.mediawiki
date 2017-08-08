@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 
                   The following are tests for soundness and completeness of query answering methods for DL-Lite<sub>f</sub>, DL-Lite<sub>R</sub> and DL-Lite<sub>A</sub>. These tests can be used as input for our ''evaluator'' engine. Information about this engine can be found [[evaluation_engine| here]]
 

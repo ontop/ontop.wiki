@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 The following are our experiments with different systems and LUBM3X-lite
 
 == LUBM3X-lite benchmarks ==

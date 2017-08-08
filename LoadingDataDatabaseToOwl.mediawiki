@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Loading Data from Database to OWL ==
 
 [[ObdalibPluginTutorial| << Back to Tutorial Index]]

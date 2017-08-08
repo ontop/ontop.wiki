@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == ISWC 2013 Benchmark Details ==
 
 For the full results of the experiments with LUBMex20, IMDB, BSBM and FishMark can be found in:

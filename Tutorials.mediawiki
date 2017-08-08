@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 Basic Tutorials
 * [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse]]
 * [[Easy-Tutorial:-Using-Ontop-from-Protege]]

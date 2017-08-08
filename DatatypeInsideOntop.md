@@ -1,3 +1,5 @@
+_valid for Ontop Version 1_
+
 # Datatype handling inside Ontop
 
 *Note that this page is only intended for ontop developers*

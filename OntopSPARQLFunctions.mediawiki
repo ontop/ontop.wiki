@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == SPARQL Functions ==
 
 Thanks to Nika Pona for the first implementation of the SPARQL functions.

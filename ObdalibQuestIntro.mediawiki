@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Introduction to Quest ==
 
 Quest is a SPARQL engine that supports RDFS and OWL 2 QL entailment regimes. Quest can work in two "data modes" that define how the data is given to Quest. 

@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Performance Notes ==
 
 === Large TBoxes (e.g., SNOMED CT and such) (VIRTUAL or CLASSIC) ===

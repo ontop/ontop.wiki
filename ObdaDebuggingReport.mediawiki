@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Integration Test ==
 
 The main purpose of this test is to check the correctness of the SQL queries porduced by a newer version of the quonto reasoner. It is executing a given conjuctive querie twice, one time with the old version and one time with the new version of the reasoner and finally it compares the number of returned tuples of the resulting SQL queries. If the number of tuples is the same the test is considered successfull otherwise it fails. 

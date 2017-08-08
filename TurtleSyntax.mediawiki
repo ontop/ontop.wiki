@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 __TOC__
 
 This is a short introduction to the Turtle syntax used in the target of [[ontopOBDAModel#Mapping_axioms| mapping axioms]], which are part of [[ontopOBDAModel| OBDA Model]].

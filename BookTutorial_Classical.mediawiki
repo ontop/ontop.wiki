@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Using '''Quest''' in classic ABox mode ==
 
 This tutorial is working with a bigger amount of data and gives you a "hands-on" introduction to the real application of ontology mapping. The tutorial shows the usage of the '''Quest''' reasoner with the so-called "classic Abox" configuration. In this configuration the reasoner will take all individuals in the ontolgy and store them in a inmemory data base, which then will be used for evalutating the queries. You should follow each steps and try by yourself to gradually get familiar with the plugin environment.  

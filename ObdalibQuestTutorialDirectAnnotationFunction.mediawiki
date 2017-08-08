@@ -1,3 +1,5 @@
+''valid for Ontop Version 1''
+
 == Querying the In-Memory Database ==
 
 [[ObdalibPluginTutorial| << Back to Tutorial Index]]
