@@ -1,4 +1,4 @@
-valid for Ontop Version 1
+''valid for Ontop Version 1''
 
 1. Set up a database. You can download a <a href="https://sourceforge.net/projects/ontop4obda/files/sample-data/h2-ontop-20160114.zip">pre-bundled H2 server</a> and run it in your memory (<code>h2.bat</code> file on Windows, and <code>sh h2.sh</code> command from terminal on Linux/Mac). Alternatively, you can install your own database server, create a <code>books</code> database and populate it using the <a href="https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql">SQL script</a>. 
 
