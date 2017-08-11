@@ -9,17 +9,22 @@ Changed Behaviours:
 The OWLAPI and RDF4J API bindings of Ontop API have been redesigned.
 Packages structure has been completely refactored  (see examples: https://github.com/ontop/ontop-api-examples)
 
+## Protege
+Small changes have been done on Protege GUI
+you can follow the [[ Easy Tutorial | EasyTutorialOntopv3AndProtege]] for the first steps.
+
 ## Update mapping from ontop v1 to v3
 
 Mapping files have changed and they need to be adapted so that they will work properly into version 3.
 The main differences to consider while switching from v1 to v3 are:
 * Ontop native OBDA files do not contain anymore information about the datasource. The JDBC connection info is now stored into a separate properties file.
 * Fully qualified column names (e.g `table1.col1`) are not accepted anymore as reference into the mapping. An alias should be used instead. (e.g `table1.col1` AS `alias_t1_c1`)
+* The rules for datatype type inference and checking are changed. Now we use only mapping and database to infer the datatypes (complying with R2RML), and the (range axioms) in the ontologies to check the compatibility (complying with OWL).
 
-We provide some tools to help with the conversion of the mapping. Further manual changes could be necessary.
+We provide some tools to help with the conversion of the mapping. Further manual changes could be necessary .
 
-* [Use ontop cli](#ontop-command-line-interface)
-* [Use Protege](#protege)
+* [Use ontop cli](#ontop-command-line-interface) (handle fully qualified names and datasource extraction)
+* [Use Protege](#protege) (handle datasource extraction)
 
 ### Ontop Command Line Interface
 
