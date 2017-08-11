@@ -2,7 +2,7 @@
 
 __TOC__
 <a name="v3.0-beta-1"></a>
-=== August 11, 2017 ::  Version 3.0-beta-1 ===
+=== August 11, 2017 ::  Version 3.0.0-beta-1 ===
 Note that this is the first release from version 3 series with many internal refactoring and improvements, and bug fixes. 
 However, these changes also cause incompatibility with Ontop v1. See [[MigrationGuideV1toV3|the migration guide]]. 
 
