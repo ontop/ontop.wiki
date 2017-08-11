@@ -1,5 +1,22 @@
 # Migration Guide from Ontop v1 to V3
 
+Changed Behaviours:
+* JDBC connection information is stored in a separate properties file
+* Fully qualified columns (table.column) are not allowed in the target part of the mapping language. One has to explicitly create an alias (e.g. table.column AS table_column) and use the alias in the target. (complying with R2RML)
+* The rules for datatype type inference and checking are changed. Now we use only mapping and database to infer the datatypes (complying with R2RML), and the (range axioms) in the ontologies to check the compatibility (complying with OWL).
+
+New features:
+
+* Major refactoring of the internal structure of the Ontop system
+* Databases for Integration Tests have been dockerized.
+* Upgrade Sesame to the latest version of RDF4J (v2.2.2).
+* Redesigned the OWLAPI and RDF4J API bindings of Ontop API (see examples: https://github.com/ontop/ontop-api-examples)
+* Upgrade of R2RML API to v0.6.0
+* Official support of both Tomcat and Jetty (v9) for deploying a SPARQL endpoint
+* Protege: support for "Synchronize Reasoner" in the Reasoner menu
+* Better support of Optional (bugfix #190)
+* CLI tool for converting Mapping from v1 to v3
+
 ## Update mapping from ontop v1 to v3
 
 Mapping files have changed and they need to be adapted so that they will work properly into version 3.
@@ -12,14 +29,14 @@ We provide some tools to help with the conversion of the mapping. Further manual
 * [Use ontop cli](#ontop-command-line-interface)
 * [Use Protege](#protege)
 
-# Ontop Command Line Interface
+### Ontop Command Line Interface
 
 Ontop ships a shell script (`ontop` for *nix)  and a bat file (`ontop.bat` for Windows) exposing the core functionality and several utilities through the command line interface. 
 
 * [Setup](#setup-ontop-cli)
 * [ontop v1-to-v3](#ontop-mapping-conversion)
 
-## Setup Ontop CLI
+### Setup Ontop CLI
 
 First, you have to download `ontop` latest distribution file from our [download page](https://sourceforge.net/projects/ontop4obda/files/).
 Unzip it in a folder. Open the command line terminal and cd to that folder.
@@ -41,15 +58,15 @@ Commands are:
 See 'ontop help <command>' for more information on a specific command.
 ```
 
-### jdbc configuratoin
+* jdbc configuration
 
 For jdbc drivers, you will need to manually download them and put them into the `jdbc` directory.
 
-### PATH
+* PATH
 
 Consider put the directory of ontop to your `PATH`.
 
-## Ontop mapping conversion
+* Ontop mapping conversion
 ```
 usage: ontop mapping v1-to-v3
 
@@ -85,12 +102,12 @@ OPTIONS
 
 ```
 
-# Protege
+## Protege
 Load your current ontology and ontop native mapping file into Protege. 
 The file should still be loaded correctly. 
 Saving for the first time, the datasource info will be extracted from the mapping file and it will be stored into an external .properties file.
 
-E.g.
+Example of properties file
 ```
 jdbc.name = ConncectionName
 jdbc.url = jdbc:database://localhost:port/dbName
