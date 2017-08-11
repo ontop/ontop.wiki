@@ -5,17 +5,9 @@ Changed Behaviours:
 * Fully qualified columns (table.column) are not allowed in the target part of the mapping language. One has to explicitly create an alias (e.g. table.column AS table_column) and use the alias in the target. (complying with R2RML)
 * The rules for datatype type inference and checking are changed. Now we use only mapping and database to infer the datatypes (complying with R2RML), and the (range axioms) in the ontologies to check the compatibility (complying with OWL).
 
-New features:
-
-* Major refactoring of the internal structure of the Ontop system
-* Databases for Integration Tests have been dockerized.
-* Upgrade Sesame to the latest version of RDF4J (v2.2.2).
-* Redesigned the OWLAPI and RDF4J API bindings of Ontop API (see examples: https://github.com/ontop/ontop-api-examples)
-* Upgrade of R2RML API to v0.6.0
-* Official support of both Tomcat and Jetty (v9) for deploying a SPARQL endpoint
-* Protege: support for "Synchronize Reasoner" in the Reasoner menu
-* Better support of Optional (bugfix #190)
-* CLI tool for converting Mapping from v1 to v3
+## Ontop Java API
+The OWLAPI and RDF4J API bindings of Ontop API have been redesigned.
+Packages structure has been completely refactored  (see examples: https://github.com/ontop/ontop-api-examples)
 
 ## Update mapping from ontop v1 to v3
 
