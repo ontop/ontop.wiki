@@ -1,5 +1,3 @@
-''valid for Ontop Version 1''
-
 == Ontop Releases ==
 
 __TOC__
