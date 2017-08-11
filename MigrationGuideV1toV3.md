@@ -50,7 +50,7 @@ For jdbc drivers, you will need to manually download them and put them into the 
 Consider put the directory of ontop to your `PATH`.
 
 ## Ontop mapping conversion
-
+```
 usage: ontop mapping v1-to-v3
 
 NAME
@@ -83,6 +83,18 @@ OPTIONS
         --simplify-projection
             Replace projection with * whenever possible in SQL queries
 
+```
+
 # Protege
-Load your current ontology and ontop native mapping file into Protege. The file should still be loaded correctly. 
-Saving for the first time, the datasource info will be extracted from the mapping file and they will be stored into an external .properties file 
+Load your current ontology and ontop native mapping file into Protege. 
+The file should still be loaded correctly. 
+Saving for the first time, the datasource info will be extracted from the mapping file and it will be stored into an external .properties file.
+
+E.g.
+```
+jdbc.name = ConncectionName
+jdbc.url = jdbc:database://localhost:port/dbName
+jdbc.user = dbUser
+jdbc.password = dbPassword
+jdbc.driver = driverUrl
+```
