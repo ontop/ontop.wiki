@@ -1,5 +1,3 @@
-''valid for Ontop Version 1''
-
 __TOC__
 
 = Academia =
