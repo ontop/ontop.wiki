@@ -16,7 +16,7 @@ New features:
 * Major refactoring of the internal structure of the Ontop system
 * Databases for Integration Tests have been dockerized.
 * Upgrade Sesame to the latest version of RDF4J (v2.2.2).
-* Redesigned the OWLAPI and RDF4J API bindings of Ontop API (see examples: https://github.com/ontop/ontop-api-examples)
+* The redesigned OWLAPI and RDF4J API bindings of Ontop API (see examples: https://github.com/ontop/ontop-api-examples)
 * Upgrade of R2RML API to v0.6.0
 * Official support of both Tomcat and Jetty (v9) for deploying a SPARQL endpoint
 * Better support of Optional (bugfix #190)
