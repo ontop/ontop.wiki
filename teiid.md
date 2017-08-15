@@ -1,4 +1,4 @@
-_valid for Ontop Version 1_
+_valid for Ontop Versions 1 and 3_
 
 Teiid installation
 ==================
@@ -10,33 +10,30 @@ According to its website, http://teiid.jboss.org/,
 Teiid can thus be used to federate heterogeneous RDBMS behind one JDBC interface. This is its most common usage with Ontop.
 
 
-To install it, in March 2016, you need to download the following components:
-  - *Application server with Teiid Runtime:* 8.12.4 With EAP http://teiid.jboss.org/downloads/ (you may need to register as a developer before downloading it).
-  - Teiid Designer: 9.2.0 
-  - *IDE*: Eclipse Luna
+To install it, in August 2017, you need to download the following components:
+  - *JBoss AS/Wildfly application server with Teiid Runtime:* 9.3.2 With Wildfly/Console (http://teiid.jboss.org/downloads/, you may need to register as a developer before downloading it).
+  - Teiid Designer: 11.0.0
+  - *IDE*: Eclipse Neon or later
   - Java 1.8
 
-**Note:** Teiid Designer version 9.2.0 is compatibly with only Eclipse Luna(4.4) and Teiid Runtime 8.12.4.
 
 Step 1: Install the Teiid designer
 -----------------------------------
-- Open Eclipse (Luna)
+- Open Eclipse (Neon or later)
 - Launch the Help > Install New Software action
 - Add the following update site URLs but DO NOT install them. Various dependent plugins required for Teiid Designer will be installed as needed. Make sure “Contact all update sites during install to find required software” is checked.  
-   - http://download.jboss.org/jbosstools/targetplatforms/jbosstoolstarget/luna/  
-   - http://download.jboss.org/jbosstools/updates/stable/luna/  
-   - http://download.jboss.org/jbosstools/updates/stable/luna/integration-stack/  
-- Install Teiid Designer 9.2 via update site:  
-   - http://download.jboss.org/jbosstools/updates/release/luna/integration-stack/teiiddesigner/9.2.0.Final/
-- Install *JBoss Data Virtualization Development* packages
-- Continue through restarting Eclipse
+   - http://download.jboss.org/jbosstools/targetplatforms/jbtistarget/4.4.1.CR1/jbtis/REPO
+   - http://download.jboss.org/jbosstools/neon/stable/updates/
+- Install Teiid Designer 11.0 via update site:  
+   - http://download.jboss.org/jbosstools/updates/release/neon/integration-stack/teiiddesigner/11.0.0.Final/
+- Click Install button and continue through restarting Eclipse
 
 
 
-Step 2: Set up the JBoss application server with Teiid support
+Step 2: Set up the JBoss AS/Wildfly application server with Teiid support
 ---------------------------------------------------------------
 
- - Download and unzip JBoss EAP with Teiid Runtime
+ - Download and unzip JBoss AS/Wildfly with Teiid Runtime
  - Create an admin user: `$YOUR_JBOSS_DIR/bin/add-user.sh`
     - Type: management user
     - Realm: ManagementRealm

@@ -1,4 +1,4 @@
-''valid for Ontop Version 1''
+''valid for Ontop Versions 1 and 3''
 
 == Data Federation Tutorial (Part 1) ==
 
@@ -18,7 +18,7 @@ These steps will show you how to create a metadata model for our sample database
 #Select <tt>File > Import...</tt> from the menu bar.
 #Select <tt>Teiid Designer > JDBC Database</tt> in the Import window.
 #Create a new Connection Profile by selecting <tt>New...</tt>.
-#Choose '''PostgreSQL''' (or H2) as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field. <p> <blockquote>''' '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases. '''</blockquote></p>
+#Choose '''PostgreSQL''' (or H2) as the "Connection Profile Types" and type the value <tt>books<\tt> in the "Name" field. <p> <blockquote>''' '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is that the value will become the namespace for each table across different databases. '''</blockquote></p>
 #Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
 #Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".
 #:
@@ -26,8 +26,8 @@ These steps will show you how to create a metadata model for our sample database
 #:
 #Proceed to "Next" to "Select Database Metadata" dialog. Choose '''TABLE''' in "Table Types" list. Select "Next".
 #In the next dialog, put a check mark on '''public''' schema that will mark all the tables in <tt>books</tt> database. Select "Next"
-#Accept all the default values in the "Specify Import Options" dialog. Select "Finish".
-#Once the import operation finishes, the plugin will create an XMI metadata file called `books.xmi. You should be able to find it in the "Model Explorer" tab under BookFederation project folder.
+#In the "Specify Import Options" dialog, set the JNDI name to <tt>books<\tt>. Select "Finish".
+#Once the import operation finishes, the plugin will create an XMI metadata file called "books.xmi". You should be able to find it in the "Model Explorer" tab under BookFederation project folder.
 #Repeat the above steps for creating the metadata for the <tt>bookstores</tt> database.
 
 [[attachments/BookFederationTutorial/xmi-modelling.png| 1000px)]]
@@ -37,33 +37,34 @@ These steps will show you how to create a metadata model for our sample database
 These steps will show you to create a server instance in Eclipse for data source deployment:
 
 #Click on the "No default server defined" link at the bottom of "Model Explorer" tab. A dialog window will pop out to create a new Teiid server connection.
-#Put the "Display Name": <tt>BookFederationServer</tt>
-#Click on "New..." link for the "JBoss Server" and another dialog window will pop out.
-#Select "JBoss EAP 6.1+ Runtime Server"
-#Put the server's host name according to your server installation (by default, use <tt>localhost</tt> for local installation). Accept the other default values by selecting "Next".
+#Select "WildFly 10.x".
+#Set the server's host name according to your server installation (by default, use <tt>localhost</tt> for local installation). Accept the other default values by selecting "Next".
+#Set the server's name to <tt>BookFederationServer</tt>
+#Click "Next" (twice).
 #Adjust the "Home Directory" to your <tt>JBOSS_HOME</tt> location.
-#Adjust the "Configuration file" to <tt>JBOSS_HOME/standalone/configuration/standalone-teiid.xml</tt>. Accept all the default values until it reaches "Finish".
+#Adjust the "Configuration file" to <tt>JBOSS_HOME/standalone/configuration/standalone-teiid.xml</tt>.
 #Optional: You can create security questions for password protection.
-#Put the "User name" and "Password" according to your initial server installation. Select "Finish".
+#Put the "User name" and "Password" according to your initial server installation. Click "Finish".
 
 '''Testing server instance'''
 
-#Run the server by clicking the start icon in "Servers" tab. If the tab doesn't show, go to <tt>Window > Show View > Other...</tt> in the Eclipse main menu. Select <tt>Server > Servers</tt>.
+#Run the server by clicking on the start icon in the "Servers" tab. If the tab doesn't show, go to <tt>Window > Show View > Other...</tt> in the Eclipse main menu. Select <tt>Server > Servers</tt>.
 #Look at the "Console" tab and make sure the server runs properly (i.e., no error messages).
 
 '''Testing JDBC connection'''
 
 [[attachments/BookFederationTutorial/teiid-server-instance.png| 800px)]]
 
-#Go to "Teiid Server" tab (see image above). If the tab doesn't show, go to "Servers" tab, expand "Teiid Server Configuration" and do double-click on "BookFederationServer".
+#Double-click on the server's name in the "Servers" tab. This should open the server's configuration in the main window.
+#Select the "Teiid Server" tab (bottom of the main window).
 #Go to "JDBC Connection" section in the "Teiid instance" tab and modify the "User name" as <tt>user</tt> and "Password" as <tt>user1664!</tt> (if you have created an application user as described in [[Teiid]]).
 #Click on "Test JDBC Connection" link and "Test Administration Connection". Both must return OK.
 
 '''Data preview'''
 
-You can perform data preview through your metadata models without creating VDBs. To preview the records of <tt>Books</tt> database:
+You can (optionally) perform data preview through your metadata models without creating VDBs. To preview the records of <tt>Books</tt> database:
 #Select "books.xmi" in "Model Explorer' tab and do right-click followed by selecting <tt>Modeling > Set Connection Profile</tt>. 
-#Expand the "Database Connections" and select "books". Select "OK".
+#Expand the "Database Connections" and select <\tt>books<tt>. Select "OK".
 #Expand "books.xmi" and select a table (e.g., "tb_books").
 #Do a right-click and select <tt>Modeling > Preview Data</tt>.
 #Browse the "SQL Results View" tab to see the returned data.
@@ -72,9 +73,7 @@ You can perform data preview through your metadata models without creating VDBs.
 
 ==== Troubleshooting ====
 
-There might be a deployment issue when you try to preview data for other different databases. To solve it, you have to delete all the deployment files in the <tt>JBOSS_HOME/standalone/data/teiid-data/</tt> folder, i.e., all files begin with <tt>PREVIEW_</tt> prefix. This action will force Designer to redeploy the files and redo the connection to the new database.
-
-'''Note:''' If you are using h2 database, h2 JDBC connector might not be deployed to JBOSS Server automatically. If you get the following exception, you should deploy the connector using JBOSS administration console. 
+If you are using h2 database, h2 JDBC connector might not be deployed to JBOSS Server automatically. If you get the following exception, you should deploy the connector using JBOSS administration console. 
 
 <pre>
 org.teiid.runtime.client.TeiidClientException: java.lang.RuntimeException: Remote org.teiid.core.TeiidProcessingException: TEIID30504 books: TEIID11009 java.sql.SQLException: javax.resource.ResourceException: IJ000453: Unable to get managed connection for java:/PREVIEW_a57f3d49-fc50-44c2-a569-945a0d892de2_BookFederation_books
@@ -91,8 +90,8 @@ In order for a VDB to be executable, a Data Source (or, Connection Factory) need
 
 #Select "books.xmi" in "Model Explorer" tab.
 #Do a right click and then select <tt>Modelling > Create Data Source</tt>
-#Put the "Data Source Name": <tt>books</tt>
-#Select the "Connection Source" by selecting "Use Connection Profile Info" option and choose <tt>books</tt> in the drop menu. Select "Finish".
+#Type in the "Data Source Name": <tt>books</tt>
+#Set the "Connection Source" by selecting the "Use Connection Profile Info" option and choose <tt>books</tt> in the drop menu. Click "OK".
 #Repeat all the steps to setup the data source for "bookstores.xmi" model.
 
 [[attachments/BookFederationTutorial/teiid-data-source.png| 400px)]]
@@ -109,7 +108,8 @@ We are now ready to create a virtual database (VDB) for the two relational model
 #:
 #Select one of the models (e.g., "books.xmi") and check the "Translator Name" and "JNDI Name" are properly given (Note: both properties are available in "Source Binding Definition" tab).
 #If the "Translator Name" is empty, enter the appropriate value based on the target DBMS. In this case select <tt>postgresql</tt> from the combo box.
-#Save the VDB if any modification occurs.
+#You may need to type a proper version number (e.g "1.0") in the "Version" field.
+#Save the VDB (<tt> File > Save<\tt>) if any modification occurs.
 
 ==== Step 3: Deploying VDB ====
 
@@ -150,17 +150,17 @@ Download these resources for the tutorial:
 
 ==== Define data source connection ====
 
-#Launch Protégé and open the downloaded files.
-#Go to "Datasource Selector" tab and select the "Books" data source.
-#Take a brief look at the connection parameters for Teiid:
+#Launch Protege and open the downloaded .owl file (Note: all three files must be in the same directory).
+#If they are not displayed, activate the "Ontop SPARQL" and "Ontop Mappings" tabs (menu <tt> Window > Tabs<\tt>) 
+#Go to the "Ontop Mappings/Datasource Selector" tab and enter the following connection parameters for Teiid:
 #* JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
 #* Database Username: "user"
-#* Database Password: "user"
+#* Database Password: "user1664!"
 #* JDBC Driver: "org.teiid.jdbc.TeiidDriver"
 
-You might need to setup Teiid JDBC driver in the Protégé preferences:
+You might need to setup Teiid JDBC driver in the Protege preferences:
 #Download the JDBC driver (please make sure to have the JDBC driver corresponding to your Teiid version).
-#Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
+#Select "File > Preferences..." in Protege main menu and go to "JDBC Drivers" tab. Select "Add" 
 #Fill the parameters as follow:
 #* Description: "Teiid Driver"
 #* Class Name: "org.teiid.jdbc.TeiidDriver"

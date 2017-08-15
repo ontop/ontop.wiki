@@ -6,13 +6,6 @@ xsd:		http://www.w3.org/2001/XMLSchema#
 rdfs:		http://www.w3.org/2000/01/rdf-schema#
 quest:		http://obda.org/quest#
 
-[SourceDeclaration]
-sourceUri	Books
-connectionUrl	jdbc:teiid:bookselling@mm://localhost:31000
-username	user
-password	user123/
-driverClass	org.teiid.jdbc.TeiidDriver
-
 [MappingDeclaration] @collection [[
 mappingId	cl_Authors
 target		:author/{wr_code}/ a :Author ; :name {wr_name} . 

@@ -1,4 +1,4 @@
-''valid for Ontop Version 1''
+''valid for Ontop Version 1 and 3''
 
 == Data Federation (Part 2) ==
 
@@ -6,7 +6,7 @@ __TOC__
 
 This tutorial continues the [[BookFederationTutorial| first part]] of the two series of BookFederation tutorial. Previously, we have shown you how to integrate two databases and create a virtual database (VDB) and make it cooperate with the OBDA plugin. In this tutorial, we are going to extend the VDB by adding another data source coming from a text file. We are going to add prices to the books that are sold by the store. And the price list is saved in a CSV file as an external source.
 
-Before we start, [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial_Part2/bookprices.csv download] the text file for this tutorial and save it to your file system (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). It is important to create a new folder to keep the text file. And indeed, you may have more than one files there. However, all the text files must have the same columns structure in one directory.
+Before we start, [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial_Part2/bookprices.csv download] the text file for this tutorial and save it in a dedicated folder of your file system. It is important to create a new folder for this purpose. And indeed, you may have more than one files there. However, all the text files in the same folder must have the same columns structure.
 
 === Create Relational Metadata Model ===
 
@@ -31,7 +31,7 @@ These steps will show you how to create a metadata model for the text file using
 [[attachments/BookFederationTutorial_Part2/teiid-flat-file.png| 400px)]]
 
 # Select "Flat File Data Source" and type "bookprices" in the Name field.
-# Locate the directory of the text file (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). Select '''Finish'''  to go back to the parent window.
+# Locate the directory of the text file. Select '''Finish'''  to go back to the parent window.
 # Select '''OK'''  to close the window.
 # Again, do a right-click and select <tt>Modelling > Create Data Source</tt>.
 # Type "bookprices-file" in the Data Source Name field.
@@ -42,15 +42,15 @@ These steps will show you how to create a metadata model for the text file using
 
 After we have the metadata and deploy the data source, it's time to extend our VDB.
 #Open "bookselling.vdb" in the Model Explorer.
-# Select the Add icon.
-# Locate the "bookprices.xmi" in the Project Explorer. Select '''OK'''  and a new row entry is added to the VDB.
-# Make sure the Translator is "file" and rename the JNDI Name to "bookprices-file" (this should follow the data source name).
+#Click on  the "Add model" icon (bottom left of the main window).
+# Locate "bookprices.xmi" in the Project Explorer. Select '''OK''' and a new row entry is added to the VDB.
+# Make sure the Translator is "file" and rename the JNDI Name to "bookprices-file" if needed (this should follow the data source name).
 # Save the VDB.
 
 ==== Redeploy the VDB ====
 
 Before we start redeploying the new VDB, we need to activate the file connection (it doesn't go automatically as in JDBC case).
-#Go to "Database Designer" perspective. If you don't see this perspective at the corner top-right, select <tt>Window > Open Perspective > Other...</tt> in the main menu and then select "Database Development". Select '''OK''' .
+#Go to "Database Designer" perspective. If you don't see this perspective at the corner top-right, select <tt>Window > Show View > Other...</tt> in the main menu and then select "Database Management > Data Source Explorer".
 # Select <tt>ODA Data Sources > Flat File Data Source > bookprices</tt> in the Data Source Explorer. Do a right-click and select '''Connect''' .
 
 Now we are ready to redeploy the VDB.
@@ -72,14 +72,15 @@ Execute the query and you should get the result as shown in the image below.
 ==== Create a view (Optional) ====
 
 If you observe the query string, it is cluttered with the data organization inside the file. We can hide this information and simplify the query by creating a view in the VDB.
-#Create a new metadata: <tt>File > New > Teiid Metadata Model</tt>.
+#Create a new metadata model: <tt>File > New > Teiid Metadata Model</tt>.
 # Fill the parameters:
 #* Model Name = "bookprices_view"
 #* Model Class = "Relational"
 #* Model Type = "View Model"
 # Select '''Finish'''  and save it.
-# Select the new metadata "bookprices_view.xmi" and select <tt>New Child > Base Table</tt> action. Name the table "tb_prices".
-# Create three new columns: <tt>New Child > Column</tt>
+# Select the new metadata "bookprices_view.xmi" in the Model Explorer, right-click and select the <tt>New Child > Table</tt> action. Name the table "tb_prices".
+# Select the "Column" tab and click "Add" (or alternatively, select the "tb_prices" table in the Model Explorer, right-click and select the <tt>New Child > Column</tt> action).
+"Create three new columns:
 #* bk_code:int
 #* bk_price:double 
 [[attachments/BookFederationTutorial_Part2/teiid-transformation-diagram.png| 500px)]]
@@ -97,7 +98,7 @@ FROM
 select * from tb_prices
 </pre>
 
-You should get the same result as in the previous.
+You should get the same result as previously.
 
 === Working with OBDA Plugin ===
 
@@ -110,7 +111,7 @@ Check the Resources section below to compare your work.
 
 === Resources ===
 
-[https://github.com/ontop/ontop/wiki/attachments/BookFederationTutorial_Part2/BookFederation-part2_Final.zip BookFederation-part2_Final.zip]: contains an example work.
+[https://github.com/ontop/ontop/wiki/attachments/BookFederationTutorial_Part2/BookFederation-part2.zip BookFederation-part2.zip]: contains an example work.
 
 === References ===
 
