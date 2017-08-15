@@ -1,5 +1,3 @@
-''valid for Ontop Versions 1 and 3''
-
 == Data Federation Tutorial (Part 1) ==
 
 __TOC__ 

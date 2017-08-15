@@ -1,5 +1,3 @@
-_valid for Ontop Versions 1 and 3_
-
 Teiid installation
 ==================
 
