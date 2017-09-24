@@ -188,7 +188,7 @@ R2RML Mapping for table team:
     .
 </pre>
 
-R2RML Mapping for table team:
+R2RML Mapping for table player:
 
 <pre>
 <TriplesMapPlayer>
