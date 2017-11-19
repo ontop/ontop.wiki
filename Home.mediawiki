@@ -63,6 +63,6 @@ The most recent beta release is ontop 3.0.0-beta-1, released on August 11, 2017.
 == Citations == 
 
 * If you use ontop in your work, please cite the following SWJ article for the system description. 
-** Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering   SPARQL Queries over Relational Databases]. In: ''Semantic Web Journal (2016)'' (to appear).
+** Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering SPARQL Queries over Relational Databases].  In: Semantic Web Journal 8.3 (2017), pp. 471–487.
 
 * If you want to cite the techniques behind Ontop. Check [http://ontop.inf.unibz.it/publications/ Our Publications].
