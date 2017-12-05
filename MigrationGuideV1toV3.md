@@ -24,7 +24,7 @@ The main differences to consider while switching from v1 to v3 are:
 We provide some tools to help with the conversion of the mapping. Further manual changes could be necessary .
 
 * [Use ontop cli](#ontop-command-line-interface) (handle fully qualified names and datasource extraction)
-* [Use Protege](#protege) (handle datasource extraction)
+* [Use Protege](#protege-1) (handle datasource extraction)
 
 ### Ontop Command Line Interface
 
