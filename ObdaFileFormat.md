@@ -116,5 +116,4 @@ source        SELECT fname, lname, id FROM students
 **Note**: Remember to add a space before and after semicolumn in the target.
 
 ## Useful Information
-* [ontop Mapping Syntax](https://github.com/ontop/ontop/wiki/ontopMappingSyntax).
 * [OBDA and Q File Formats](https://github.com/ontop/ontop/wiki/ObdaFileFormats).
