@@ -110,5 +110,5 @@ jdbc.name = ConncectionName
 jdbc.url = jdbc:database://localhost:port/dbName
 jdbc.user = dbUser
 jdbc.password = dbPassword
-jdbc.driver = driverUrl
+jdbc.driver = org.postgresql.Driver
 ```
