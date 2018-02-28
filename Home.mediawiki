@@ -4,7 +4,7 @@ __NOTOC__
 
 The most recent stable release is ontop 1.18.1, released on June 16, 2017. 
 
-The most recent beta release is ontop 3.0.0-beta-1, released on August 11, 2017. 
+The most recent beta release is ontop 3.0.0-beta-2, released on February 28, 2018. 
 
 * [http://ontop.inf.unibz.it/?page_id=11 Downloads]
 * [[OntopReleases|Release Notes]]
