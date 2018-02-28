@@ -9,7 +9,7 @@ Changed Behaviours:
 
 New features:
 * Novel left join optimization techniques (issue #230)
-* Limit appended to test SQL queries and SPARQL queries in Protégé
+* LIMIT appended to test SQL queries and SPARQL queries in Protégé
 * Report illegal usage of Fully qualified column names (FQDN) in the target part of a mapping assertion
 * Support for the SPARQL isNumeric function
 
