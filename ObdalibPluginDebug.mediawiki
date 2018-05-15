@@ -28,7 +28,7 @@ $ mvn clean install -DskipTests
 
 3. compile ontop-protege plugin jar file. 
 ```console
-$ cd ontop/ontop-protege
+$ cd client/protege
 $ mvn bundle:bundle 
 ```
 
