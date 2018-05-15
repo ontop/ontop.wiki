@@ -7,7 +7,10 @@ __TOC__
 This page describe how to debug Protege Plugin of Ontop from  IntelliJ.
 
 <b>If you just want to test the plugin (without debugging), you only need to follow the step of building the Protege plugin, and then run Protege as usual:</b>
-build/distribution/ontop-protege/Protege-[version]/run.sh
+```console
+$ build/distribution/ontop-protege/Protege-[version]/run.sh
+```
+
 
 == Build the protege plugin ==
 The suggested procedure is 
