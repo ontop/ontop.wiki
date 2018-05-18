@@ -1,4 +1,4 @@
-''valid for Ontop Version 3''
+''valid for Ontop Version 1''
 
 __TOC__
 
