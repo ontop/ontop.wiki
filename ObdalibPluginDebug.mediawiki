@@ -89,7 +89,7 @@ bin/protege-launcher.jar
 ```
 * Working Directory: directory of Protege
 
-* Use classpath of module: <code>ontop-protege</code>
+* Use classpath of module ontop-protege
 
 [[attachments/ObdalibPluginDebug/ScreenshotConfiguration.png]]
 
