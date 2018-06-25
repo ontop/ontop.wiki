@@ -55,7 +55,7 @@ $ mvn bundle:bundle
 
 3. Copy the generated plugin into the Protege plugin directory:
 ```console
-$ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependencies/protege/Protege-[protege-version]/plugins/
+$ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependencies/protege/Protege-&#91;protege-version&#93;/plugins/
 ```
 <b>Make sure that there is only one Protege plugin in <code>build/dependencies/protege/Protege-\[protege-version\]/plugins/</code>.</b>
 
@@ -63,7 +63,7 @@ $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependenc
 = Debug in IntelliJ =
 
 == Module Setting ==
-Add jars from <code>build/dependencies/protege/Protege-\[protege-version\]/</code> to the classpath:
+Add jars from <code>build/dependencies/protege/Protege-[protege-version]/</code> to the classpath:
 
 bundles/guava.jar
 bundles/logback-classic.jar
