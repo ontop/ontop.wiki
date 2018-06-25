@@ -22,16 +22,16 @@ Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
 $ source .bash_profile
 ```
 
-2. Unzip the protege bundle from the ontop-build-dependencies:
+2. Unzip the Protege distribution:
 ```console
-$ cd ontop-build-dependencies
+$ cd build/dependencies
 $ unzip protege-[protege-version]-platform-independent.zip -d protege
 ```
-See  [[Build | here]] in case the folder ontop-build-dependencies is empty.
+See  [[Build | here]] in case the folder build/dependencies is empty.
 
 == Procedure ==
 
-<b>Note that every time you modify the code, you need to recompile and build the Ontop distribution as follows.</b>
+<b>Each time you modify the code, you need to recompile and build the Ontop distribution as follows.</b>
 
 Suggested procedure:
 
@@ -42,7 +42,7 @@ $ ./build-plugin.sh
 
 Alternaltive procedure:
 
-1. Fom the root directory of Ontop, run the script to compile and build Ontop bundles:
+1. Fom Ontop's root directory, run the script to compile and build Ontop bundles:
 ```console
 $ mvn clean install -DskipTests
 ```
@@ -57,13 +57,13 @@ $ mvn bundle:bundle
 ```console
 $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependencies/protege/Protege-[protege-version]/plugins/
 ```
-<b>Make sure that there is only one Protege plugin in `build/dependencies/protege/Protege-[protege-version]/plugins/`.</b>
+<b>Make sure that there is only one Protege plugin in <code>build/dependencies/protege/Protege-[protege-version]/plugins/</code>.</b>
 
 
 = Debug in IntelliJ =
 
 == Module Setting ==
-Add jars from `build/dependencies/protege/Protege-[protege-version]/` to the classpath:
+Add jars from <code>build/dependencies/protege/Protege-[protege-version]/</code> to the classpath:
 
 bundles/guava.jar
 bundles/logback-classic.jar
