@@ -57,13 +57,13 @@ $ mvn bundle:bundle
 ```console
 $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependencies/protege/Protege-[protege-version]/plugins/
 ```
-<b>Make sure that there is only one Protege plugin in <code>build/dependencies/protege/Protege-[protege-version]/plugins/</code>.</b>
+<b>Make sure that there is only one Protege plugin in <code>build/dependencies/protege/Protege-\[protege-version\]/plugins/</code>.</b>
 
 
 = Debug in IntelliJ =
 
 == Module Setting ==
-Add jars from <code>build/dependencies/protege/Protege-[protege-version]/</code> to the classpath:
+Add jars from <code>build/dependencies/protege/Protege-\[protege-version\]/</code> to the classpath:
 
 bundles/guava.jar
 bundles/logback-classic.jar
