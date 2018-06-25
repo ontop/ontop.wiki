@@ -2,14 +2,15 @@
 
 __TOC__
 
-= Run/Debug Protege Plugin from IntelliJ =
 
-This page describe how to debug Protege Plugin of Ontop from  IntelliJ.
+This page describe how to debug Protege Plugin of Ontop from IntelliJ.
 
 <b>If you just want to test the plugin (without debugging), you only need to follow the step of building the Protege plugin, and then run Protege as usual:</b>
 ```console
 $ build/distribution/ontop-protege/Protege-[protege-version]/run.sh
 ```
+
+= Build the Protege plugin =
 
 == Requirements ==
 
@@ -27,8 +28,7 @@ $ unzip protege-5.0.0-beta-21-platform-independent.zip -d protege
 ```
 See  [[Build | here]] in case the folder ontop-build-dependencies is empty.
 
-
-== Build the protege plugin ==
+== Procedure ==
 
 <b>Note that every time you modify the code, you need to recompile and build the ontop distribution as follows.</b>
 
@@ -59,9 +59,9 @@ $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependenc
 <b>Make sure that there is only one Protege plugin in `build/dependencies/protege/Protege-[protege-version]/plugins/`</b>
 
 
-== Debug in IntelliJ ==
+= Debug in IntelliJ =
 
-=== Module Setting ===
+== Module Setting ==
 Add jars from `build/dependencies/protege/Protege-[protege-version]/` to the classpath:
 
 bundles/guava.jar
@@ -73,7 +73,7 @@ bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/Screenshotpackage.png]]
 
-=== Run Configuration ===
+== Run Configuration ==
 
 * Main Class: <code>org.protege.osgi.framework.Launcher</code>
 
@@ -92,6 +92,6 @@ bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/ScreenshotConfiguration.png]]
 
-=== Run / Debug ===
+== Run / Debug ==
 
 [[attachments/ObdalibPluginDebug/Screenshotdebug.png]]
