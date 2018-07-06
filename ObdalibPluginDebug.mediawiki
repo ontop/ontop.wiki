@@ -112,9 +112,11 @@ bin/protege-launcher.jar
 === Protege run options ===
 
 * Edit the the script  build/dependencies/protege/Protege-[protege-version]/run.sh, adding the following JVM option:
-<code>
+```
 -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
-</code>
+
+
+```
 * Note that parameter 'suspend' is set to 'y'
 
 === Run / Debug ===
