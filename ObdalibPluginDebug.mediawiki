@@ -103,19 +103,18 @@ bin/protege-launcher.jar
 
 === IntelliJ configuration ===
 
-* Create a remote configuration: "Edit configurations", select "Remote", then click "+"
+* Create a remote configuration: 'Edit configurations', select 'Remote', then click '+'
 
 * Host: localhost
 
-* Port: choose a port number (e.g. 5005 in what follows) 
+* Port: choose a port number (5005 in what follows) 
 
 === Protege run options ===
 
 * Edit the the script  build/dependencies/protege/Protege-[protege-version]/run.sh, adding the following JVM option:
-```
+<code>
 -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
-```
- 
+</code>
 * Note that parameter 'suspend' is set to 'y'
 
 === Run / Debug ===
