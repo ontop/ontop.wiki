@@ -62,7 +62,10 @@ $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependenc
 
 = Debug in IntelliJ =
 
-== Module Setting ==
+== Option 1: Run Protege from an IntelliJ configuration ==
+
+=== Module Setting ===
+
 Add jars from build/dependencies/protege/Protege-[protege-version]/ to the classpath:
 
 bundles/guava.jar
@@ -74,12 +77,11 @@ bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/Screenshotpackage.png]]
 
-== Run Configuration ==
+=== Run Configuration ===
 
 * Main Class: <code>org.protege.osgi.framework.Launcher</code>
 
-* VM Options
-
+* JVM Options:
 ```
 -Xmx500M -Xms200M
 -Dlogback.configurationFile=conf/logback.xml
@@ -93,6 +95,31 @@ bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/ScreenshotConfiguration.png]]
 
-== Run / Debug ==
+=== Run / Debug ===
 
 [[attachments/ObdalibPluginDebug/Screenshotdebug.png]]
+
+== Option 2: Remote debugger ==
+
+=== IntelliJ configuration ===
+
+* Create a remote configuration: "Edit configurations", select "Remote", then click "+"
+
+* Host: localhost
+
+* Port: choose a port number (e.g. 5005 in what follows) 
+
+=== Protege run options ===
+
+* Edit the the script  build/dependencies/protege/Protege-[protege-version]/run.sh, adding the following JVM option:
+```
+-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
+```
+ 
+* Note that parameter 'suspend' is set to 'y'
+
+=== Run / Debug ===
+
+* Execute  build/dependencies/protege/Protege-[protege-version]/run.sh
+
+* From IntelliJ, click on the Debug button (or Shift+F9)
