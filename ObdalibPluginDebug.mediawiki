@@ -66,7 +66,7 @@ $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependenc
 
 === Module Setting ===
 
-Add jars from <tt>build/dependencies/protege/Protege-[protege-version]/ to the classpath</tt>:
+Add jars from build/dependencies/protege/Protege-[protege-version]/ to the classpath:
 ```
 bundles/guava.jar
 bundles/logback-classic.jar
@@ -119,6 +119,6 @@ bin/protege-launcher.jar
 
 === Run / Debug ===
 
-* Execute <tt>build/dependencies/protege/Protege-[protege-version]/run.sh</tt>
+* Execute build/dependencies/protege/Protege-[protege-version]/run.sh
 
 * From IntelliJ, click on the Debug button (or Shift+F9)
