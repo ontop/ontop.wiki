@@ -9,15 +9,15 @@ Using Quest as a SPARQL endpoint requires to webserver to run [http://www.openrd
 This is by far the easiest way to run a Quest SPARQL endpoint. You will simply need to run the pre-configured [http://www.eclipse.org/jetty/ Jetty webserver].
 *Download the ZIP file marked as "ontop-jetty-bundle-*" from our [http://sourceforge.net/projects/ontop4obda/files/ Download page]
 *Unzip the package into some folder, for example: /usr/jetty
-*Setup the variable JETTY_HOME to point to this folder. In Unix/Mac this can be done using the <tt>export</tt> command, e.g, 
+*Setup the variable JETTY_HOME to point to this folder. In Unix/Mac this can be done using the <tt>export</tt> command, e.g: 
 <pre>
-export JETTY_HOME=/Users/mariano/Downloads/
+export JETTY_HOME=/usr/jetty/
 </pre>
-*Run the server with the command 
+*Go to directory ontop-base, and run the server with the command:
 <pre>
-java -jar start.jar
+java -jar ../start.jar
 </pre>
-*Direct your browsers to [http://localhost:8080/openrdf-workbench/ http://localhost:8080/openrdf-workbench/]
+*Direct your browsers to [http://0.0.0.0:8080/rdf4j-workbench]
 
 If you need to change the default port, or to you want to increase the memory available for the server ('''recommended for best performance''') you should modify the etc/jetty.xml and start.ini files respectively. For more information about Jetty and how to configure/run the web server [http://wiki.eclipse.org/Jetty#Getting_Started:_Download.2C_Install.2C_Run follow this link].
 
