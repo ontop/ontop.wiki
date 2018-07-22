@@ -20,7 +20,7 @@ java -jar ../start.jar
 </pre>
 *Direct your browsers to [http://0.0.0.0:8080/rdf4j-workbench]
 
-If you need to change the default port, or to you want to increase the memory available for the server ('''recommended for best performance''') you should modify the etc/jetty.xml and start.ini files respectively. For more information about Jetty and how to configure/run the web server [http://wiki.eclipse.org/Jetty#Getting_Started:_Download.2C_Install.2C_Run follow this link].
+If you need to change the default port, or if you want to increase the memory available for the server (recommended for best performance) you should modify the etc/jetty.xml and start.ini files respectively. For more information about Jetty and how to configure/run the web server, [http://wiki.eclipse.org/Jetty#Getting_Started:_Download.2C_Install.2C_Run follow this link].
 
 <blockquote>'''
 '''TIP:''' Increase your web-server's memory to get the best performance.
@@ -40,13 +40,13 @@ You need to copy the corresponding JDBC driver into $JETTY_HOME/lib/ext.
 == Installing Ontop using the prepacked RDF4J Workbench ==
 ''valid for Ontop Version 3.0.0-beta-2''
 
-These are the instructions to setup a Ontop SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat.
+These are instructions to set up a Ontop SPARQL endpoint on an '''existing Web Server''' such as Apache Tomcat.
 This is the second easiest option to install Ontop.
-We pre-packed Ontop into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:
-*Download the latest version of ''ontop-webapps'': ontop-x.xx.x/ontop-webapps-x.xx.x.zip from [https://sourceforge.net/projects/ontop4obda/files/ SourceForge].
+We pre-packed Ontop into the RDF4J .war files, and you only need to drop this wars into the webapps folder of your web server, as follows:
+*Download the latest version of ''ontop-webapps'': ontop-x.xx.x/ontop-webapps-x.xx.x.zip from [https://sourceforge.net/projects/ontop4obda/files/ our Download page].
 *Extract rdf4j-workbench.war and rdf4j-server.war from ontop-webapps-x.xx.x.zip
 *Move the two files to your server's ''[Server_Home]/webapps'' folder. You could also use the Tomcat Manager ([http://localhost:8080/manager http://localhost:8080/manager]) to deploy the WAR files.
-*Start the server.
+*(Re)start the server.
 *Browse to [http://localhost:8080/rdf4j-workbench http://localhost:8080/rdf4j-workbench].
 
 If everything went right, you should see the main page with the list of repositories. More importantly, if you try to create a new repository, the drop-down menu will include "Ontop Virtual RDF Store". 
@@ -56,7 +56,7 @@ If everything went right, you should see the main page with the list of reposito
 == Installing Ontop in an arbitrary RDF4J Workbench ==
 ''valid for Ontop Version 1''
 
-This are the instructions to create your own RDF4J workbench .war files from scratch. Use this if you are not satisfied with the pre-packed .war files (for example, because you need a different version of RDF4J).
+These are instructions to create your own RDF4J workbench .war files from scratch. Use this if you are not satisfied with the pre-packed .war files (for example, because you need a different version of RDF4J).
 First, download the Sesame framework package:
 *Download the [http://sourceforge.net/projects/sesame/files/Sesame%202/ Sesame framework].
 *Unzip it to a new folder [RDF4J_home].
