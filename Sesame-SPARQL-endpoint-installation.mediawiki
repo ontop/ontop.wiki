@@ -1,13 +1,14 @@
-''valid for Ontop Version 3.0.0-beta-2''
-
 __TOC__
 
-Using Quest as a SPARQL endpoint requires to webserver to run [http://www.openrdf.org/doc/sesame2/users/ch06.html Sesame Workbench] and some extra setup to install Quest. There are three ways to do this which we now list. Please try the first options first, these are the easiest ones. 
+Using Ontop as a SPARQL endpoint requires the [http://www.openrdf.org/doc/sesame2/users/ch06.html RDF4J framemork] and some extra setup to install Ontop.
+There are three ways to do this which we now list. Please try the first options first, these are the easiest ones. 
 
 == Using the ready to run Jetty package ==
+''valid for Ontop Version 3.0.0-beta-2''
 
-This is by far the easiest way to run a Quest SPARQL endpoint. You will simply need to run the pre-configured [http://www.eclipse.org/jetty/ Jetty webserver].
-*Download the ZIP file marked as "ontop-jetty-bundle-*" from our [http://sourceforge.net/projects/ontop4obda/files/ Download page]
+
+This is by far the easiest way to run a Ontop SPARQL endpoint. You will simply need to run the pre-configured [http://www.eclipse.org/jetty/ Jetty webserver].
+*Download the ZIP file "ontop-x.xx.x/ontop-jetty-bundle-*" from our [http://sourceforge.net/projects/ontop4obda/files/ Download page]
 *Unzip the package into some folder, for example: /usr/jetty
 *Setup the variable JETTY_HOME to point to this folder. In Unix/Mac this can be done using the <tt>export</tt> command, e.g: 
 <pre>
@@ -26,7 +27,7 @@ If you need to change the default port, or to you want to increase the memory av
 '''</blockquote>
 
 <blockquote>'''
-'''TIP:''' Keep in mind that the Jetty webserver and the Sesame workbench are systems that are independent from Quest, and hence we do not provide documentation on them. If you have any issues running the webserver/workbench please also check Jetty and Sesame's documentation.
+'''TIP:''' Keep in mind that the Jetty webserver and the RDF4J workbench are systems that are independent from Ontop, and hence we do not provide documentation on them. If you have any issues running the webserver/workbench please also check Jetty and RDF4J's documentation.
 '''</blockquote>
 
 === Troubleshooting ===
@@ -36,40 +37,46 @@ No suitable driver found for jdbc:postgresql://....
 </pre>
 You need to copy the corresponding JDBC driver into $JETTY_HOME/lib/ext.
 
-== Installing Quest using the prepacked Sesame Workbench ==
-This are the instructions to setup a Quest SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat (Version 6 only, version 7 seems to be incompatible with Sesame's workbench) or others. This is the second easiest option to install Quest. We have pre-packed Quest into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:
-*Download the latest version of ''ontop-sesame-webapps'' from ontop-x.xx.x/ontop-sesame-webapps-x.xx.x.zip in [https://sourceforge.net/projects/ontop4obda/files/ SourceForge].
-*Extract openrdf-sesame.war and openrdf-workbench.war from ontop-sesame-webapps-x.xx.x.zip
-*Put the two files in your server's ''[Server_Home]/webapps'' folder. You could also use the Tomcat Manager ([http://localhost:8080/manager http://localhost:8080/manager]) to deploy the WAR files.
-*Start the server.
-*Browse to [http://localhost:8080/openrdf-workbench http://localhost:8080/openrdf-workbench].
+== Installing Ontop using the prepacked RDF4J Workbench ==
+''valid for Ontop Version 3.0.0-beta-2''
 
-If everything went right, you should see the main page with the list of repositories. More importantly, if you try to create a new repository, the drop down menu will include Quest virtual and classic repositories. 
+These are the instructions to setup a Ontop SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat.
+This is the second easiest option to install Ontop.
+We pre-packed Ontop into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:
+*Download the latest version of ''ontop-webapps'': ontop-x.xx.x/ontop-webapps-x.xx.x.zip from [https://sourceforge.net/projects/ontop4obda/files/ SourceForge].
+*Extract rdf4j-workbench.war and rdf4j-server.war from ontop-webapps-x.xx.x.zip
+*Move the two files to your server's ''[Server_Home]/webapps'' folder. You could also use the Tomcat Manager ([http://localhost:8080/manager http://localhost:8080/manager]) to deploy the WAR files.
+*Start the server.
+*Browse to [http://localhost:8080/rdf4j-workbench http://localhost:8080/rdf4j-workbench].
+
+If everything went right, you should see the main page with the list of repositories. More importantly, if you try to create a new repository, the drop-down menu will include "Ontop Virtual RDF Store". 
 
 [[attachments/ObdalibQuestSesameInstall/new-repo-menu.png]]
 
-== Installing Quest in an arbitrary Sesame Workbench ==
-This are the instructions to create your own sesame workbench .war files from scratch. Use this if you are not satisfied with the pre-packed .war files (for example, because you need a different version of Sesame).
-First, the user should download the Sesame framework package:
-*Download the [http://sourceforge.net/projects/sesame/files/Sesame%202/ Sesame framework].
-*Unzip it to a new folder [Sesame_home].
+== Installing Ontop in an arbitrary RDF4J Workbench ==
+''valid for Ontop Version 1''
 
-Then, in order to make Quest available through Sesame, it is needed to drop the necessary libraries into a specific folder of the provided war files:
-*Download "Quest-libraries" from our [http://ontop.inf.unibz.it/?page_id=11 Download page].
-*Unzip it to a temporary folder [Quest_libraries].
+This are the instructions to create your own RDF4J workbench .war files from scratch. Use this if you are not satisfied with the pre-packed .war files (for example, because you need a different version of RDF4J).
+First, download the Sesame framework package:
+*Download the [http://sourceforge.net/projects/sesame/files/Sesame%202/ Sesame framework].
+*Unzip it to a new folder [RDF4J_home].
+
+Then, in order to make Ontop available through RDF4J, drop the necessary libraries into a specific folder of the provided war files:
+*Download "Ontop-libraries" from our [http://ontop.inf.unibz.it/?page_id=11 Download page].
+*Unzip it to a temporary folder [Ontop_libraries].
 
 *Copy '''openrdf-sesame.war''' file from [Sesame_home/war] to a new location.
 *Open the war file and navigate to [WEB-INF/lib].
-*Copy all the jar files from [Quest_libraries] to [WEB_INF/lib].
+*Copy all the jar files from [Ontop_libraries] to [WEB_INF/lib].
 
 
 *Copy '''openrdf-worbkench.war''' file from [Sesame_home/war] to a new location.
 *Open the war file and navigate to [WEB-INF/lib].
-*Copy all the jar files from [Quest_libraries] to [WEB_INF/lib].
+*Copy all the jar files from [Ontop_libraries] to [WEB_INF/lib].
 
 
-To make Quest visible on the Sesame Workbench, the following file manipulation must be carried out on '''openrdf-workbench.war''':
-*Download "Workbench-Quest" from our [http://ontop.inf.unibz.it/?page_id=11 Download page].
+To make Ontop visible on the Sesame Workbench, the following file manipulation must be carried out on '''openrdf-workbench.war''':
+*Download "Workbench-Ontop" from our [http://ontop.inf.unibz.it/?page_id=11 Download page].
 *Extract it to a new temporary folder.
 *Copy [messages.xsl] and replace the one in [locale/].
 *Copy [create-quest-inmemory.xsl] and [create-quest-virtual.xsl] and put them into [transformations/].
