@@ -51,8 +51,6 @@ We pre-packed Ontop into the RDF4J .war files, and you only need to drop this wa
 
 If everything went right, you should see the main page with the list of repositories. More importantly, if you try to create a new repository, the drop-down menu will include "Ontop Virtual RDF Store". 
 
-[[attachments/ObdalibQuestSesameInstall/new-repo-menu.png]]
-
 == Installing Ontop in an arbitrary RDF4J Workbench ==
 ''valid for Ontop Version 1''
 
