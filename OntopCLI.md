@@ -93,9 +93,10 @@ OPTIONS
 Execute a SPARQL query using Ontop mapping.
 
 ```
-$  ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.obda \
-  -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl \
-  -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
+$  ./ontop query -m /Users/xiao/obda/univ-benchQL.obda \
+  -t /Users/xiao/obda/univ-benchQL.owl \
+  -q /Users/xiao/obda/q1.txt \
+  -p /Users/xiao/obda/univ-benchQL.properties	
 
 x
 <http://www.Department0.University0.edu/GraduateStudent44>
@@ -108,10 +109,11 @@ x
 
 Execute a SPARQL query using R2RML mapping and output the query result to a file.
 ```
-$ ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.ttl \
- -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl \
- -o /tmp/q1.csv -l jdbc:mysql://10.7.20.39/lubm1 -u fish   -p fish  \
- -d com.mysql.jdbc.Driver -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
+$ ./ontop query -m /Users/xiao/obda/univ-benchQL.ttl \
+ -t /Users/xiao/obda/univ-benchQL.owl \
+ -o /tmp/q1.csv \
+ -q /Users/xiao/obda/q1.txt \
+ -p /Users/xiao/obda/univ-benchQL.properties	
 
 $ cat /tmp/q1.csv
 x
@@ -123,7 +125,7 @@ x
 
 ## ontop materialize
 
-The second option is the '''materialization utility''', it does not need any query file, but instead, needs the user to specify a format in which he/she wants the output (either to terminal or output file). Materialization is helpful when you want to generate RDF data out of your database, using the provided mappings. This utility will take all the triples that the mappings can produce from the data source, and write it to file or terminal surface. For large sets of data the result will be large and might take some seconds to produce. The user can choose between three different formats of output: Turtle, N3 or RDF/XML. 
+The second option is the '''materialization utility''', it does not need any query file, but instead, needs the user to specify a format in which he/she wants the output (either to terminal or output file). Materialization is helpful when you want to generate RDF data out of your database, using the provided mappings. This utility will take all the triples that the mapping can produce from the data source, and write it to the output. For very large datasets, producing the output might take some time. The user can choose between three output formats: Turtle, N3 or RDF/XML. 
 
 ```
 $ ./ontop help materialize
@@ -178,9 +180,9 @@ OPTIONS
 Example:
 
 ```
-$ ~/opt/ontop-1.15/ontop materialize -l jdbc:h2:tcp://localhost/./../data/books \
- -d org.h2.Driver -m exampleBooks.ttl -u sa -p passowrd \
- -f turtle -o materializedBooks.ttl
+$ /.ontop materialize -m exampleBooks.ttl \
+ -f turtle -o materializedBooks.ttl \
+ -p books.properties
 ```
 ## ontop mapping
 
