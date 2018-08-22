@@ -285,13 +285,13 @@ OPTIONS
             base uri of the generated mapping
 
         -m <mapping file>, --mapping <mapping file>
-            Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
+            Output mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
         -p <properties file>, --properties <properties file>
             Properties file
 
         -t <ontology file>, --ontology <ontology file>
-            OWL ontology file
+            Output OWL ontology file
 ```
 
 ## Ontop preferences
