@@ -4,10 +4,10 @@ How to build Ontop Bundles
 ==========================
 
 * Requirements
- * Java 8
- * Maven
- * git
- * [git-lfs](https://git-lfs.github.com/)
+  * Java 8
+  * Maven
+  * git
+  * **[git-lfs](https://git-lfs.github.com/)**
 
 * Building Ontop bundles is straightforward: simply invoke `build-release.sh`.
 
@@ -15,9 +15,9 @@ How to build Ontop Bundles
 If so, you will be prompted to run `git submodule init` and `git submodule update`.
 
 * The built bundles are located in `build/distribution/`:
- * `ontop-dist/`: libraries/scripts to use ontop with the OWLAPI or RDF4J and from the command line.
- * `ontop-protege/it.unibz.inf.ontop.protege-[ontop-version].jar`: plugin for Protege 5.x installation files (drop it in Protege’s plugins folder).
- * `ontop-protege/ontop-protege-bundle-[ontop-version].zip` : Protege 5.2 bundled with Ontop and JDBC plugins. Ready to run package: just unzip and use the run.sh or run.bat start scripts.
- * `ontop-webapps/`: WAR files required to create a Quest SPARQL end-point webapp. Drop them into the webapps folder of your Servlet server.
- * `ontop-jetty/` : Jetty 9 + RDF4J workbench + Ontop, ready to run as a SPARQL end-point.
- * `ontop-tomcat/` : Tomcat 8 + RDF4J workbench + Ontop, ready to run as a SPARQL end-point.
+  * `ontop-dist/`: libraries/scripts to use ontop with the OWLAPI or RDF4J and from the command line.
+  * `ontop-protege/it.unibz.inf.ontop.protege-[ontop-version].jar`: plugin for Protege 5.x installation files (drop it in Protege’s plugins folder).
+  * `ontop-protege/ontop-protege-bundle-[ontop-version].zip` : Protege 5.2 bundled with Ontop and JDBC plugins. Ready to run package: just unzip and use the run.sh or run.bat start scripts.
+  * `ontop-webapps/`: WAR files required to create a Quest SPARQL end-point webapp. Drop them into the webapps folder of your Servlet server.
+  * `ontop-jetty/` : Jetty 9 + RDF4J workbench + Ontop, ready to run as a SPARQL end-point.
+  * `ontop-tomcat/` : Tomcat 8 + RDF4J workbench + Ontop, ready to run as a SPARQL end-point.
