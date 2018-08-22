@@ -1,4 +1,4 @@
-_valid for Ontop Version 1_
+_valid for Ontop Version 3.0.0-beta-2_
 
 # Ontop Command Line Interface
 
@@ -37,7 +37,12 @@ For jdbc drivers, you will need to manually download them and put them into the 
 
 ### PATH
 
-Consider put the directory of ontop to your `PATH`.
+Consider putting the directory of ontop to your `PATH`.
+
+### Property file
+Most commannd below require or accept as input a property file.
+This is where you will specify the jdbc connection parameters.
+A basic template can be found [/ontop/ontop/wiki/attachments/propertyFiles/basic.properties here]
 
 ## `ontop query`
 
@@ -47,7 +52,7 @@ You can use them if you already have a scenario test case including:
 * a working database to connect to,
 * a SPARQL query file
 
-The `ontop query` command helps you to set up the system, run the query from the query string file over it, and get the results either in output file or terminal output. What the script actually does is to set up Quest using the owl and the mapping file, parses the query from the file and executes it over the created instance of Quest.
+The `ontop query` command helps you to set up the system, run the query from the query string file over it, and get the results either in output file or terminal output. What the script actually does is to set up Ontop using the owl and the mapping file, parses the query from the file and executes it over the created instance of Ontop.
 
 ```
 $ ./ontop help query
@@ -56,39 +61,32 @@ NAME
         ontology
 
 SYNOPSIS
-        ontop query [ {-d | --driver-class} <jdbcDriver> ] [ --disable-reasoning ]
-                [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
-                [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
-                [ {-q | --query} <queryFile> ] [ {-t | --ontology} <ontologyFile> ]
-                [ {-u | --username} <jdbcUserName> ]
+        ontop query [ --disable-reasoning ] [ --enable-annotations ]
+                {-m | --mapping} <mapping file> [ {-o | --output} <output> ]
+                {-p | --properties} <properties file> {-q | --query} <queryFile>
+                [ {-t | --ontology} <ontology file> ]
 
 OPTIONS
-        -d <jdbcDriver>, --driver-class <jdbcDriver>
-            class name of the jdbc Driver (only for R2RML mapping)
-
         --disable-reasoning
             disable OWL reasoning. Default: false
 
-        -l <jdbcUrl>, --url <jdbcUrl>
-            jdbcUrl for the jdbc connection (only for R2RML mapping)
+        --enable-annotations
+            enable annotation properties defined in the ontology. Default: false
 
-        -m <mappingFile>, --mapping <mappingFile>
+        -m <mapping file>, --mapping <mapping file>
             Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
         -o <output>, --output <output>
-            output file (default) or directory (for --separate-files)
+            output file (default)
 
-        -p <jdbcPassword>, --password <jdbcPassword>
-            password for the jdbc connection (only for R2RML mapping)
+        -p <properties file>, --properties <properties file>
+            Properties file
 
         -q <queryFile>, --query <queryFile>
-            SPARQL query file
+            SPARQL SELECT query file
 
-        -t <ontologyFile>, --ontology <ontologyFile>
+        -t <ontology file>, --ontology <ontology file>
             OWL ontology file
-
-        -u <jdbcUserName>, --username <jdbcUserName>
-            user name for the jdbc connection (only for R2RML mapping)
 ```
 
 ### Example 1. 
@@ -135,49 +133,47 @@ NAME
         the OWL ontology
 
 SYNOPSIS
-        ontop materialize [ {-d | --driver-class} <jdbcDriver> ]
-                [ --disable-reasoning ] [ {-f | --format} <outputFormat> ]
-                [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
-                [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
-                [ --separate-files ] [ {-t | --ontology} <ontologyFile> ]
-                [ {-u | --username} <jdbcUserName> ]
+        ontop materialize [ --disable-reasoning ] [ --enable-annotations ]
+                [ {-f | --format} <outputFormat> ] {-m | --mapping} <mapping file>
+                [ --no-streaming ] [ {-o | --output} <output> ]
+                {-p | --properties} <properties file> [ --separate-files ]
+                [ {-t | --ontology} <ontology file> ]
 
 OPTIONS
-        -d <jdbcDriver>, --driver-class <jdbcDriver>
-            class name of the jdbc Driver (only for R2RML mapping)
-
         --disable-reasoning
             disable OWL reasoning. Default: false
+
+        --enable-annotations
+            enable annotation properties defined in the ontology. Default: false
 
         -f <outputFormat>, --format <outputFormat>
             The format of the materialized ontology. Default: rdfxml
 
-            This options value is restricted to the following value(s):
+            This options value is restricted to the following set of values:
                 rdfxml
                 owlxml
                 turtle
+                n3
 
-        -l <jdbcUrl>, --url <jdbcUrl>
-            jdbcUrl for the jdbc connection (only for R2RML mapping)
-
-        -m <mappingFile>, --mapping <mappingFile>
+        -m <mapping file>, --mapping <mapping file>
             Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
-        -o <output>, --output <output>
-            output file (default) or directory (for --separate-files)
+        --no-streaming
+            All the SQL results of one big query will be stored in memory. Not
+            recommended. Default: false.
 
-        -p <jdbcPassword>, --password <jdbcPassword>
-            password for the jdbc connection (only for R2RML mapping)
+        -o <output>, --output <output>
+            output file (default) or directory (only for --separate-files)
+
+        -p <properties file>, --properties <properties file>
+            Properties file
 
         --separate-files
             generating separate files for different classes/properties. This is
             useful for materializing large OBDA setting. Default: false.
 
-        -t <ontologyFile>, --ontology <ontologyFile>
+        -t <ontology file>, --ontology <ontology file>
             OWL ontology file
-
-        -u <jdbcUserName>, --username <jdbcUserName>
-            user name for the jdbc connection (only for R2RML mapping)
 ```
 
 Example:
@@ -195,7 +191,8 @@ NAME
         ontop mapping - Manipulate mapping files
 
 SYNOPSIS
-        ontop mapping { pretty-r2rml | to-obda | to-r2rml } [--] [cmd-options]
+        ontop mapping { pretty-r2rml | to-obda | to-r2rml | v1-to-v3 } [--]
+                [cmd-options]
 
         Where command-specific options [cmd-options] are:
             pretty-r2rml: {-i | --input} <input.ttl> {-o | --output}
@@ -203,6 +200,8 @@ SYNOPSIS
             to-obda: {-i | --input} <mapping.ttl> [ {-o | --output} <mapping.obda> ]
             to-r2rml: [ {-t | --ontology} <ontology.owl> ] {-i | --input}
                     <mapping.obda> [ {-o | --output} <mapping.ttl> ]
+            v1-to-v3: [ --simplify-projection ] {-m | --mapping} <mapping file>
+                    [ --overwrite ] [ {-o | --output} <mapping.obda> ]
 
         See 'ontop help mapping <command>' for more information on a specific command.
 ```
@@ -276,33 +275,22 @@ NAME
         ontop bootstrap - Bootstrap ontology and mapping from the database
 
 SYNOPSIS
-        ontop bootstrap [ {-b | --base-uri} <baseURI> ]
-                [ {-d | --driver-class} <jdbcDriver> ] [ {-l | --url} <jdbcUrl> ]
-                {-m | --mapping} <mappingFile> [ {-p | --password} <jdbcPassword> ]
-                [ {-t | --ontology} <ontologyFile> ]
-                [ {-u | --username} <jdbcUserName> ]
+        ontop bootstrap [ {-b | --base-iri} <base IRI> ]
+                {-m | --mapping} <mapping file> {-p | --properties} <properties file>
+                [ {-t | --ontology} <ontology file> ]
 
 OPTIONS
-        -b <baseURI>, --base-uri <baseURI>
+        -b <base IRI>, --base-iri <base IRI>
             base uri of the generated mapping
 
-        -d <jdbcDriver>, --driver-class <jdbcDriver>
-            class name of the jdbc Driver (only for R2RML mapping)
-
-        -l <jdbcUrl>, --url <jdbcUrl>
-            jdbcUrl for the jdbc connection (only for R2RML mapping)
-
-        -m <mappingFile>, --mapping <mappingFile>
+        -m <mapping file>, --mapping <mapping file>
             Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
-        -p <jdbcPassword>, --password <jdbcPassword>
-            password for the jdbc connection (only for R2RML mapping)
+        -p <properties file>, --properties <properties file>
+            Properties file
 
-        -t <ontologyFile>, --ontology <ontologyFile>
+        -t <ontology file>, --ontology <ontology file>
             OWL ontology file
-
-        -u <jdbcUserName>, --username <jdbcUserName>
-            user name for the jdbc connection (only for R2RML mapping)
 ```
 
 ## Ontop preferences
