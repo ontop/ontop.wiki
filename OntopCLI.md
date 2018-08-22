@@ -40,10 +40,9 @@ For jdbc drivers, you will need to manually download them and put them into the 
 Consider putting the directory of ontop to your `PATH`.
 
 ### Property file
-Most commannd below require or accept as input a property file.
-This is where you will specify the jdbc connection parameters.
-A basic template can be found [/ontop/ontop/wiki/attachments/propertyFiles/basic.properties here]
-
+Most commands below require or accept as input a property file.
+This is where you will specify the JDBC connection parameters.
+A basic property file template can be found [here](/ontop/ontop/wiki/attachments/propertyFiles/basic.properties).
 ## `ontop query`
 
 The `ontop query` command is designed for users to be able to test their system quickly using the command line utilities. 
