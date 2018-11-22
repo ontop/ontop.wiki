@@ -8,6 +8,7 @@ How to build Ontop Bundles
   * Maven
   * git
   * **[git-lfs](https://git-lfs.github.com/)**
+  * zip
 
 * Building Ontop bundles is straightforward: simply invoke `build-release.sh`.
 
