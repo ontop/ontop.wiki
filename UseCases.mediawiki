@@ -8,7 +8,7 @@ __TOC__
 * [http://en.psu.ru/ Perm State University, Russia]: enhancing legacy information systems with a natural language query interface service; automating OBDA frameworks configuration.
 * [http://www.lr.tudelft.nl/nl/organisatie/afdelingen/control-and-operations/section-air-transport-and-operations/ Delft University of Technology - Section Air Transport and Operations, The Netherlands]: Automating contextualized maintenance documentation; OBDA used for contextualized information provisioning to line maintenance technicians.
 * [https://www.researchgate.net/publication/281275158_Recruit_-_An_Ontology_Based_Information_Retrieval_System_for_Clinical_Trials_Recruitment Recruit System] A. C. Camargo Cancer Center - Ontop is used for extracting data from relational databases into ontologies to feed a search engine for clinical trial recruiting.
-
+* [https://cenapt.pharm.uic.edu/ - Center for Natural Products Technologies] Ontop is used to convert a legacy Postgres database into RDF for SPARQL querying and feeding automated annotation systems.
 = Industry =
 * [https://www.fluidops.com/en/ fluid Operations (fluidOps)] is commercializing Optique platform where Ontop is the core query transformation module.
 * [http://www.nuance.com/index.htm Nuance]: Developing a semi-automatic matching approach which recommends new and modified data-integration rules to the user. 
