@@ -111,7 +111,7 @@ bin/protege-launcher.jar
 
 === Protege run options ===
 
-* Edit the the script  build/dependencies/protege/Protege-[protege-version]/run.sh, adding the following JVM option:
+* Edit the the script  build/distribution/ontop-protege/Protege-[protege-version]/run.sh, adding the following JVM option:
 ```
 -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
 ```
