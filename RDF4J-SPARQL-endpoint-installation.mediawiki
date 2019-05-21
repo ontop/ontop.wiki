@@ -13,7 +13,7 @@ This is by far the easiest way to run a Ontop SPARQL endpoint. You will simply n
 <pre>
 export JETTY_HOME=/usr/jetty/
 </pre>
-* Copy the corresponding JDBC driver (e.g. h2-1.4.196.jar) into $JETTY_HOME/lib/ext.
+* Copy the corresponding JDBC driver (e.g. h2-1.4.196.jar) into `$JETTY_HOME/lib/ext`.
 * Go to directory ontop-base, and run the server with the command:
 <pre>
 java -jar ../start.jar
