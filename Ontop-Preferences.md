@@ -5,7 +5,7 @@ Ontop offers many different preferences for users to configure it considering th
 ### Configure Ontop from the Protege Plugin 
 Go to <code>Launcher -> Preferences -> Quest</code> to configure Ontop preferences.
 
-####First Order Reformulation
+#### First Order Reformulation
 
 **Enable Query Rewriting:** This mode indicates if the query should be rewritten w.r.t. the existential axioms in TBox. When enabled, Ontop applies the treewitness rewriting algorithm to handle the unnamed individuals introduced existential axioms.
 
@@ -13,7 +13,7 @@ Go to <code>Launcher -> Preferences -> Quest</code> to configure Ontop preferenc
 
 **Enable owl:sameAs in mappings:** Allow a special use of owl:sameAs in mappings that needs linked table map to work, see [[iswc-crosslinked |https://github.com/ontop/ontop-examples/tree/master/iswc-crosslinked ]] .
 
-####Data Configuration
+#### Data Configuration
 Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> and <code>Classic ABox</code>. This configuration  defines how data assertions are given to the system.
 
 **Virtual Abox Mode:** In this mode Ontop functions as a mediator, located on-top of the data source linked to the ontology by means of mappings. Ontop gets as input an RDFS/OWL2QL ontology and an <code>.obda</code> file which includes a set of mappings. By using the mappings, Ontop translates SPARQL queries over the ontology into SQL queries over database.
