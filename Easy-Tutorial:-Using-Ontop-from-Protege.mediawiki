@@ -1,4 +1,4 @@
-'''A more recent version of Tutorial with Ontop v3 is at <a href="https://github.com/ontop/ontop-examples/tree/master/ontop-v3-tutorial/session1"></a>'''
+'''A more recent Tutorial with Ontop v3 is at <a href="https://github.com/ontop/ontop-examples/tree/master/ontop-v3-tutorial/session1"></a>'''
 
 ''valid for Ontop Version 1''
 
