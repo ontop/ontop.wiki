@@ -7,12 +7,14 @@ __TOC__
 
 New features:
 * Support of Protege 5.5
+* Better handling of datatypes/literals. Now ontop tries to use the native DB types as much as possible in the generated SQL queries, as opposed to cast all values to string in the older versions.
 * New command-line interface for SPARQL endpoint
 * Docker container for SPARQL endpoint (https://hub.docker.com/r/ontop/ontop-endpoint)
 * Release of Ontop on both SourceForge and GitHub
 * Preliminary support of Dremio
 * Preliminary support of Denodo
 * A new repository for the tutorial (https://github.com/ontop/ontop-tutorial)
+
 
 <a name="v3.0-beta-2"></a>
 === February 28, 2018 ::  Version 3.0.0-beta-2 ===
