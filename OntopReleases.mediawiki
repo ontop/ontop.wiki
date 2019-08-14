@@ -1,10 +1,20 @@
 == Ontop Releases ==
 
 __TOC__
+
+<a name="v3.0-beta-3"></a>
+=== August ?, 2019 ::  Version 3.0.0-beta-3 ===
+
+New features:
+* Support of Protege 5.5
+* New command-line interface for SPARQL endpoint
+* Docker container for SPARQL endpoint (https://hub.docker.com/r/ontop/ontop-endpoint)
+* Release of Ontop on both SourceForge and GitHub
+* Preliminary support of Dremio
+* Preliminary support of Denodo
+* A new repository for the tutorial (https://github.com/ontop/ontop-tutorial)
+
 <a name="v3.0-beta-2"></a>
-
-=== August 28, 2019 ::  Version 3.0.0-beta-3 ===
-
 === February 28, 2018 ::  Version 3.0.0-beta-2 ===
 
 Changed Behaviours:
