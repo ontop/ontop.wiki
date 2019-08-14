@@ -7,6 +7,7 @@ __TOC__
 
 New features:
 * Support of Protege 5.5
+* Support of BNode in R2RML 
 * Better handling of datatypes/literals. Now ontop tries to use the native DB types as much as possible in the generated SQL queries, as opposed to cast all values to string in the older versions.
 * New command-line interface for SPARQL endpoint
 * Docker container for SPARQL endpoint (https://hub.docker.com/r/ontop/ontop-endpoint)
