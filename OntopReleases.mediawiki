@@ -8,13 +8,21 @@ __TOC__
 New features:
 * Support of Protege 5.5
 * Support of BNode in R2RML 
-* Better handling of datatypes/literals. Now ontop tries to use the native DB types as much as possible in the generated SQL queries, as opposed to cast all values to string in the older versions.
+* Basic support for the  `geo:wktLiteral` datatype
 * New command-line interface for SPARQL endpoint
 * Docker container for SPARQL endpoint (https://hub.docker.com/r/ontop/ontop-endpoint)
 * Release of Ontop on both SourceForge and GitHub
 * Preliminary support of Dremio
 * Preliminary support of Denodo
+* The ordering of SPARQL variables is now preserved
 * A new repository for the tutorial (https://github.com/ontop/ontop-tutorial)
+
+Refactoring:
+* The triple predicate is now systematically used in the mapping and during query unfolding
+* The Datalog-based data structure is not used anymore at mapping processing time
+* Query containment-based optimizations applied to the mapping after saturation improved
+
+Many bugfixes.
 
 
 <a name="v3.0-beta-2"></a>
