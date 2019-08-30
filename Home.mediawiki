@@ -4,8 +4,9 @@ __NOTOC__
 
 The most recent stable release is ontop 3.0.0, released on August 24, 2019. 
 
-* [http://ontop.inf.unibz.it/?page_id=11 Downloads]
+
 * [[OntopReleases|Release Notes]]
+* Downloads from [https://sourceforge.net/projects/ontop4obda/files/ SourceForge] or [https://github.com/ontop/ontop/releases Github Releases]
 
 == Search this Wiki ==
 * If you are using Chrome, install [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
