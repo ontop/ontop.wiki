@@ -1,4 +1,4 @@
-NB: **Please use the newer version of the tutorial: https://github.com/ontop/ontop-api-examples**
+NB: **Please use the newer version of the tutorial: https://github.com/ontop/ontop-api-examples **
 
 ''valid for Ontop Version 3.0.0-beta2''
 
