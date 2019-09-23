@@ -25,7 +25,7 @@ $ source .bash_profile
 2. Unzip the Protege distribution:
 ```console
 $ cd build/dependencies
-$ unzip protege-[protege-version]-platform-independent.zip -d protege
+$ unzip Protege-[protege-version]-platform-independent.zip
 ```
 See  [[Build | here]] in case the folder build/dependencies is empty.
 
@@ -55,7 +55,7 @@ $ mvn bundle:bundle
 
 3. Copy the generated plugin into the Protege plugin directory:
 ```console
-$ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/dependencies/protege/Protege-[protege-version]/plugins/
+$ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/distribution/ontop-protege/Protege-[protege-version]/plugins/
 ```
 <b>Make sure that there is only one Protege plugin in build/dependencies/protege/Protege-[protege-version]/plugins/.</b>
 
