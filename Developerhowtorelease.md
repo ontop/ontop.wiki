@@ -1,5 +1,3 @@
-_valid for Ontop Version 1_
-
 # How to release to a new version
 
 ### Update documents

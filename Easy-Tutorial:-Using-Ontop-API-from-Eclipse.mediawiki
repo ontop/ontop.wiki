@@ -1,3 +1,5 @@
+NB: **Please use the newer version of the tutorial: https://github.com/ontop/ontop-api-examples **
+
 ''valid for Ontop Version 3.0.0-beta2''
 
 1. Install <a href="https://www.eclipse.org/downloads/">Eclipse</a>, then on Eclipse Marketplace install plugin Maven Integration for Eclipse.

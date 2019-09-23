@@ -1,10 +1,41 @@
 == Ontop Releases ==
 
 __TOC__
+
+<a name="v3.0.0"></a>
+=== August 23, 2019 :: Version 3.0.0 ===
+
+Changed behaviors:
+* The `rdfs:range` of a data property is not used anymore for inferring the non-specified datatype in a mapping assertion but for validating the datatype once specified or inferred. Datatype inference is now based on the DB datatype and follows the R2RML natural mapping (https://www.w3.org/TR/r2rml/#natural-mapping)
+
+New features:
+* Support of Protege 5.5
+* Support of BNode in R2RML 
+* Basic support for the `geo:wktLiteral` datatype (#256)
+* New command-line interface for SPARQL endpoint
+* Docker container for SPARQL endpoint (https://hub.docker.com/r/ontop/ontop-endpoint)
+* Preliminary support of Dremio
+* Preliminary support of Denodo
+* The ordering of SPARQL variables is now preserved (#291)
+* N-Triples output for materialization added
+* The SQL translation now appears as a sub-tab in the Protégé Ontop SPARQL tab
+
+Refactoring:
+* The triple predicate is now systematically used in the mapping and during query unfolding
+* Atom predicates and function symbols are now clearly distinguished
+* The Datalog-based data structure is not used anymore at mapping processing time and by the default rewriter
+* Query containment-based optimizations applied to the mapping after saturation improved
+* The materializer is now based on RDF4J (instead of OWLAPI)
+
+Project organisation:
+* Release of Ontop on both SourceForge and GitHub (#274)
+* A new repository for the tutorial (https://github.com/ontop/ontop-tutorial)
+
+
+Many bugfixes.
+
+
 <a name="v3.0-beta-2"></a>
-
-=== August 28, 2019 ::  Version 3.0.0-beta-3 ===
-
 === February 28, 2018 ::  Version 3.0.0-beta-2 ===
 
 Changed Behaviours:

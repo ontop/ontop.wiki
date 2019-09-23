@@ -2,12 +2,11 @@ __NOTOC__
 
 <img src="http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png" width="100" alt="Ontop"/>
 
-The most recent stable release is ontop 1.18.1, released on June 16, 2017. 
+The most recent stable release is ontop 3.0.0, released on August 23, 2019. 
 
-The most recent beta release is ontop 3.0.0-beta-2, released on February 28, 2018. 
 
-* [http://ontop.inf.unibz.it/?page_id=11 Downloads]
 * [[OntopReleases|Release Notes]]
+* Downloads from [https://sourceforge.net/projects/ontop4obda/files/ SourceForge] or [https://github.com/ontop/ontop/releases Github Releases]
 
 == Search this Wiki ==
 * If you are using Chrome, install [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
