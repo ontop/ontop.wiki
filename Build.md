@@ -7,16 +7,14 @@ How to build Ontop Bundles
   * Java 8
   * Maven
   * git
-  * **[git-lfs](https://git-lfs.github.com/)**
   * zip
 
 * Building Ontop bundles is straightforward: simply invoke `build-release.sh`.
 
-* The `ontop-build/dependencies` submodule may be uninitiated.
-If so, you will be prompted to run `git submodule init` and `git submodule update`.
+* The files in `ontop-build/dependencies` will be downloaded if they are not there.
 
 * The built bundles are located in `build/distribution/`:
-  * `ontop-dist/`: libraries/scripts to use ontop with the OWLAPI or RDF4J and from the command line.
+  * `ontop-cli/`: libraries/scripts to use ontop from the command line.
   * `ontop-protege/it.unibz.inf.ontop.protege-[ontop-version].jar`: plugin for Protege 5.x installation files (drop it in Protege’s plugins folder).
   * `ontop-protege/ontop-protege-bundle-[ontop-version].zip` : Protege 5.2 bundled with Ontop and JDBC plugins. Ready to run package: just unzip and use the run.sh or run.bat start scripts.
   * `ontop-webapps/`: WAR files required to create a Quest SPARQL end-point webapp. Drop them into the webapps folder of your Servlet server.
