@@ -22,12 +22,13 @@ Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
 $ source .bash_profile
 ```
 
-2. Unzip the Protege distribution:
+3. Unzip the Protege distribution:
 ```console
-$ cd build/dependencies
+$ cd build/distribution/ontop-protege
 $ unzip Protege-[protege-version]-platform-independent.zip
 ```
 See  [[Build | here]] in case the folder build/dependencies is empty.
+
 
 == Procedure ==
 
@@ -42,7 +43,7 @@ $ ./build-plugin.sh
 
 Alternaltive procedure:
 
-1. Fom Ontop's root directory, run the script to compile and build Ontop bundles:
+1. Fom Ontop's root directory, compile and build Ontop bundles:
 ```console
 $ mvn clean install -DskipTests
 ```
@@ -57,16 +58,41 @@ $ mvn bundle:bundle
 ```console
 $ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/distribution/ontop-protege/Protege-[protege-version]/plugins/
 ```
-<b>Make sure that there is only one Protege plugin in build/dependencies/protege/Protege-[protege-version]/plugins/.</b>
+If this is the first time you build the plugin, you may need to create the 'build/distribution/ontop-protege/Protege-[protege-version]/plugins/' directory.
+<b>Make sure that there is only one Protege plugin in build/distribution/ontop-protege/Protege-[protege-version]/plugins/.</b>
 
 
 = Debug in IntelliJ =
 
-== Option 1: Run Protege from an IntelliJ configuration ==
+== Option 1: Remote debugger ==
+
+=== IntelliJ configuration ===
+
+* Create a remote configuration: 'Edit configurations', select 'Remote', then click '+'
+
+* Host: <code>localhost</code>
+
+* Port: choose a port number (<code>5005</code> in what follows) 
+
+=== Protege run options ===
+
+* Edit the the script  build/distribution/ontop-protege/Protege-[protege-version]/run.sh, adding the following JVM option:
+```
+-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
+```
+* Note that parameter 'suspend' is set to 'y'
+
+=== Run / Debug ===
+
+* Execute build/distribution/ontop-protege/Protege-[protege-version]/run.sh
+
+* From IntelliJ, click on the Debug button (or Shift+F9)
+
+== Option 2 (deprecated): Run Protege from an IntelliJ configuration ==
 
 === Module Setting ===
 
-Add jars from build/dependencies/protege/Protege-[protege-version]/ to the classpath:
+Add jars from build/distribution/ontop-protege/Protege-[protege-version]/ to the classpath:
 ```
 bundles/guava.jar
 bundles/logback-classic.jar
@@ -99,26 +125,3 @@ bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/Screenshotdebug.png]]
 
-== Option 2: Remote debugger ==
-
-=== IntelliJ configuration ===
-
-* Create a remote configuration: 'Edit configurations', select 'Remote', then click '+'
-
-* Host: <code>localhost</code>
-
-* Port: choose a port number (<code>5005</code> in what follows) 
-
-=== Protege run options ===
-
-* Edit the the script  build/distribution/ontop-protege/Protege-[protege-version]/run.sh, adding the following JVM option:
-```
--agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
-```
-* Note that parameter 'suspend' is set to 'y'
-
-=== Run / Debug ===
-
-* Execute build/distribution/ontop-protege/Protege-[protege-version]/run.sh
-
-* From IntelliJ, click on the Debug button (or Shift+F9)
