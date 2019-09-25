@@ -22,12 +22,12 @@ Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
 $ source .bash_profile
 ```
 
-3. Unzip the Protege distribution:
+2. Unzip the Protege distribution:
 ```console
 $ cd build/distribution/ontop-protege
 $ unzip Protege-[protege-version]-platform-independent.zip
 ```
-See  [[Build | here]] in case the folder build/dependencies is empty.
+See  [[Build | here]] in case the folder build/distribution is empty.
 
 
 == Procedure ==
