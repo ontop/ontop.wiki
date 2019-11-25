@@ -1,5 +1,3 @@
-_valid for Ontop Version 3.0.0-beta-2_
-
 # Ontop Command Line Interface
 
 
