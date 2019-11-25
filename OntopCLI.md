@@ -62,7 +62,8 @@ NAME
 SYNOPSIS
         ontop query [ --disable-reasoning ] [ --enable-annotations ]
                 {-m | --mapping} <mapping file> [ {-o | --output} <output> ]
-                {-p | --properties} <properties file> {-q | --query} <queryFile>
+                {-p | --properties} <properties file>
+                {-q | --query} <queryFile>
                 [ {-t | --ontology} <ontology file> ]
 
 OPTIONS
@@ -70,7 +71,8 @@ OPTIONS
             disable OWL reasoning. Default: false
 
         --enable-annotations
-            enable annotation properties defined in the ontology. Default: false
+            enable annotation properties defined in the ontology. Default:
+            false
 
         -m <mapping file>, --mapping <mapping file>
             Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
@@ -130,13 +132,14 @@ The second option is the '''materialization utility''', it does not need any que
 ```
 $ ./ontop help materialize
 NAME
-        ontop materialize - Materialize the RDF graph exposed by the mapping and
-        the OWL ontology
+        ontop materialize - Materialize the RDF graph exposed by the mapping
+        and the OWL ontology
 
 SYNOPSIS
         ontop materialize [ --disable-reasoning ] [ --enable-annotations ]
-                [ {-f | --format} <outputFormat> ] {-m | --mapping} <mapping file>
-                [ --no-streaming ] [ {-o | --output} <output> ]
+                [ {-f | --format} <outputFormat> ]
+                {-m | --mapping} <mapping file> [ --no-streaming ]
+                [ {-o | --output} <output> ]
                 {-p | --properties} <properties file> [ --separate-files ]
                 [ {-t | --ontology} <ontology file> ]
 
@@ -145,16 +148,16 @@ OPTIONS
             disable OWL reasoning. Default: false
 
         --enable-annotations
-            enable annotation properties defined in the ontology. Default: false
+            enable annotation properties defined in the ontology. Default:
+            false
 
         -f <outputFormat>, --format <outputFormat>
             The format of the materialized ontology. Default: rdfxml
 
             This options value is restricted to the following set of values:
                 rdfxml
-                owlxml
                 turtle
-                n3
+                ntriples
 
         -m <mapping file>, --mapping <mapping file>
             Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
@@ -164,7 +167,7 @@ OPTIONS
             recommended. Default: false.
 
         -o <output>, --output <output>
-            output file (default) or directory (only for --separate-files)
+            output file (default) or prefix (only for --separate-files)
 
         -p <properties file>, --properties <properties file>
             Properties file
@@ -277,7 +280,8 @@ NAME
 
 SYNOPSIS
         ontop bootstrap [ {-b | --base-iri} <base IRI> ]
-                {-m | --mapping} <mapping file> {-p | --properties} <properties file>
+                {-m | --mapping} <mapping file>
+                {-p | --properties} <properties file>
                 [ {-t | --ontology} <ontology file> ]
 
 OPTIONS
@@ -285,13 +289,13 @@ OPTIONS
             base uri of the generated mapping
 
         -m <mapping file>, --mapping <mapping file>
-            Output mapping file in R2RML (.ttl) or in Ontop native format (.obda)
+            Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
         -p <properties file>, --properties <properties file>
             Properties file
 
         -t <ontology file>, --ontology <ontology file>
-            Output OWL ontology file
+            OWL ontology file
 ```
 
 ## Ontop preferences
