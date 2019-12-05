@@ -2,6 +2,25 @@
 
 __TOC__
 
+
+<a name="v3.0.0"></a>
+=== December 9, 2019 :: Version 3.0.1 ===
+
+New features:
+* Ontop endpoint now supports R2RML files and doesn't require ontology.
+
+Changed behaviors:
+* Protege: no property file (resp. mapping file) is created if no data source (resp. mapping assertion) is specified by the user.
+ 
+Refactoring:
+* Rewriting of the tree-witness rewriter (now independent from Datalog)
+
+Bug fixes:
+* Protege: fixed issues related to prefix management.
+* Materialization: fixed problem related to ntriples format.
+
+
+
 <a name="v3.0.0"></a>
 === August 23, 2019 :: Version 3.0.0 ===
 
