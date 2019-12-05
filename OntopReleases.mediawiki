@@ -11,7 +11,7 @@ New features:
 
 Changed behaviors:
 * Protege: no property file (resp. mapping file) is created if no data source (resp. mapping assertion) is specified by the user.
- 
+
 Refactoring:
 * Rewriting of the tree-witness rewriter (now independent from Datalog)
 
