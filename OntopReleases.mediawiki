@@ -3,6 +3,22 @@
 __TOC__
 
 
+<a name="v4.0.0-beta-1"></a>
+=== December 20, 2019 :: Version 4.0.0-beta-1 ===
+
+Changed behaviors:
+  * Cardinality is now enforced by default (duplicates are removed at the mapping level). This is required to support most of the aggregation functions.
+  * Functions in the SQL queries of the mapping that are unknown to Ontop do no cause the creation of SQL views anymore. The strategy regarding SQL functions moved from white-list to black-list.
+  * TODO: continue
+
+New features:
+  * SPARQL Aggregation functions SUM, COUNT, AVG, MIN, MAX are now supported. SAMPLE is implemented as MIN.
+  * Joins over terms that are constructed using different functions are now supported.
+  * TODO: continue
+ 
+Refactoring:
+ * The typing system have been entirely redesigned. TODO: continue
+
 <a name="v3.0.1"></a>
 === December 9, 2019 :: Version 3.0.1 ===
 
