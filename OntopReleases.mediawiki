@@ -11,6 +11,10 @@ Changed behaviors:
 * Functions in the SQL queries of the mapping that are unknown to Ontop do no cause the creation of SQL views anymore. The strategy regarding SQL functions moved from white-list to black-list.
 * Types returned by supported SPARQL functions now strictly follows the SPARQL 1.1 specification.
 
+Temporary limitation:
+* Due to a complete refactoring of the SQL dialect management, only H2, MySQL, PostgreSQL, Oracle, SQL server and DB2 dialects are supported in this beta. Dremio and Denodo dialects are expected to be supported in a next beta release.
+
+
 New features:
 * SPARQL Aggregation functions SUM, COUNT, AVG, MIN, MAX are now supported. SAMPLE is currently implemented as MIN.
 * Joins over terms that are constructed using different functions are now supported.
@@ -21,7 +25,10 @@ New features:
 Refactoring:
 * The typing system have been entirely redesigned. RDF types and database types are now clearly separated. Each database engine can now bring in its own data types.
 * The Datalog data structure (from version 1.x) for representing queries internally has been removed.
+* Most of the logic of SQLDialectAdapter has been moved to DBFunctionSymbolFactory and DBTypeFactory. Each database engine is expected to have its own implementation of these new interfaces.
 * The SQL generator has been rewritten.
+
+Many bugfixes.
 
 <a name="v3.0.1"></a>
 === December 9, 2019 :: Version 3.0.1 ===
