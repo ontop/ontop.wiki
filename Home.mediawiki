@@ -14,6 +14,7 @@ __NOTOC__
 * [https://www.google.it/?q=site:https://github.com/ontop/ontop/wiki With Google]
 
 == Start here ==
+* [https://ontop-vkg.org/tutorial/ Tutorial]
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
 * [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Easy Tutorial: Using Ontop API from Eclipse]] 
 * [[ObdalibFirstSteps| Other Tutorials]] 
