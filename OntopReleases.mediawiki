@@ -9,7 +9,7 @@ __TOC__
 Changed behaviors:
 * Cardinality is now enforced by default (duplicates are removed at the mapping level). This is required to support most of the aggregation functions.
 * Functions in the SQL queries of the mapping that are unknown to Ontop do no cause the creation of SQL views anymore. The strategy regarding SQL functions moved from white-list to black-list.
-* Types returned by supported SPARQL functions now strictly follows the SPARQL 1.1 specification.
+* Types returned by supported SPARQL functions now strictly follow the SPARQL 1.1 specification.
 
 
 New features:
@@ -29,7 +29,7 @@ Refactoring:
 * The SQL generator has been rewritten (was formerly translating from Datalog).
 
 Temporary limitation:
-* Due to a complete refactoring of the SQL dialect management, only H2, MySQL, PostgreSQL, Oracle, SQL server and DB2 dialects are supported in this beta. Dremio and Denodo dialects are expected to be supported in a next beta release.
+* Due to a complete refactoring of the SQL dialect management, only the H2, MySQL, PostgreSQL, Oracle, SQL server and DB2 dialects are supported in this beta. Dremio and Denodo dialects are expected to be supported in a next beta release.
 
 Many bugfixes.
 
