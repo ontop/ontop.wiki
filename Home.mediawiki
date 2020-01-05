@@ -55,7 +55,6 @@ __NOTOC__
 * [[ ObdalibPluginDebug | Build and debug Protege plugin]]
 * [[ SesameReposityDebug | Debug Jetty with Sesame plugin in IntelliJ Idea]]
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
-* [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
 
 == Citations == 
 
