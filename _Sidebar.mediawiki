@@ -1,8 +1,6 @@
 
 * Quick Start Guide
 ** Easy-Tutorials
-*** [[Easy-Tutorial:-Using-Ontop-from-Protege| Ontop from Protege]] 
-*** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Ontop Java API]] 
 ** [[ObdalibFirstSteps| More Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
@@ -64,7 +62,6 @@
 ** [[ObdalibPluginTroubleshooting| Troubleshooting]] 
 
 * Developer Guides 
-** [[ DeveloperHowToEclipse | Setup IDE ]]
 ** [[ DeveloperHowToGit | Git workflow ]]
 ** [[ Build | Build Ontop Bundles]]
 ** [[ DeveloperHowToRelease | Make a new release ]]
