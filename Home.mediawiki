@@ -14,8 +14,8 @@ __NOTOC__
 * [https://www.google.it/?q=site:https://github.com/ontop/ontop/wiki With Google]
 
 == Start here ==
-* [https://ontop-vkg.org/tutorial/ Tutorial]
-* [[ObdalibFirstSteps| Other Tutorials]] 
+* [https://ontop-vkg.org/tutorial/| Official tutorial]
+* [[ObdalibFirstSteps| Former tutorials]] 
 * [[ObdalibExamples| Examples]]
 * [[FAQ | Frequently Asked Questions (FAQ)]]
 
