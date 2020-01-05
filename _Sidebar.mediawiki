@@ -1,6 +1,5 @@
 
 * Quick Start Guide
-** Easy-Tutorials
 ** [[ObdalibFirstSteps| More Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
