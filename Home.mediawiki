@@ -46,7 +46,7 @@ __NOTOC__
 == Troubleshooting ==
 * [[ObdalibIssues| Known Issues]]
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
-* [[BugReport | Reporting a bug]]
+* [https://ontop-vkg.org/community/contributing/bug-report Reporting a bug]
 
 == Developers ==
 * [[ DeveloperHowToGit | Git workflow ]]
