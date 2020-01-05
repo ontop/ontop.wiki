@@ -19,7 +19,7 @@ __NOTOC__
 * [[ObdalibExamples| Examples]]
 * [[FAQ | Frequently Asked Questions (FAQ)]]
 
-== Using -ontop- ==
+== Using Ontop ==
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
 ** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
 * Setup Ontop as API
@@ -37,7 +37,7 @@ __NOTOC__
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
 * [[ontopOBDAModel| Ontop Mapping Language and OBDA Model ]] 
-* [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
+* [[ObdalibDataIntegration| Multiple data sources]] 
 * [[MappingDesignTips| Mapping, Ontology, and Query Design Tips]]
 ** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
 ** [[Exact-Mappings | Tuning to eliminate Unions ]]
