@@ -15,8 +15,6 @@ __NOTOC__
 
 == Start here ==
 * [https://ontop-vkg.org/tutorial/ Tutorial]
-* [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
-* [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Easy Tutorial: Using Ontop API from Eclipse]] 
 * [[ObdalibFirstSteps| Other Tutorials]] 
 * [[ObdalibExamples| Examples]]
 * [[FAQ | Frequently Asked Questions (FAQ)]]
@@ -51,14 +49,12 @@ __NOTOC__
 * [[BugReport | Reporting a bug]]
 
 == Developers ==
-* [[ DeveloperHowToEclipse | Use Eclipse or IntelliJ to develop Ontop ]]
 * [[ DeveloperHowToGit | Git workflow ]]
 * [[ Build | Build Ontop bundles ]]
 * [[ DeveloperHowToRelease | Make a new release ]]
 * [[ ObdalibPluginDebug | Build and debug Protege plugin]]
 * [[ SesameReposityDebug | Debug Jetty with Sesame plugin in IntelliJ Idea]]
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
-* [[ NameRefactoring | Name Refactoring ]]
 * [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
 
 == Citations == 
