@@ -1,5 +1,5 @@
 
-'''The content has moved to https://ontop-vkg.org/dev/debug-protege.html'''.
+'''The content has moved to https://ontop-vkg.org/dev/debug-protege'''.
 
 We just keep a deprecated method.
 
