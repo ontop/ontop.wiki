@@ -46,9 +46,5 @@ It is kept as an archive for Ontop 1.x versions and for not-yet moved pages.
 * [[ObdalibIssues| Known Issues]]
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
 
-== Developers (to be migrated) ==
-* [[ DeveloperHowToGit | Git workflow ]]
-* [[ Build | Build Ontop bundles ]]
-* [[ DeveloperHowToRelease | Make a new release ]]
-* [[ ObdalibPluginDebug | Build and debug Protege plugin]]
-* [[ SesameReposityDebug | Debug Jetty with Sesame plugin in IntelliJ Idea]]
+== Developers (deprecated) ==
+* [[ ObdalibPluginDebug | Deprecated method for Debugging the Protégé plugin]]
