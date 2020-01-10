@@ -1,10 +1,10 @@
 
-* Quick Start Guide
+* Quick Start for Ontop 1.x
 ** [[ObdalibFirstSteps| More Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
 
-* Using Ontop
+* Using Ontop 1.x
 
 ** [[ontopProUserManual | Ontop Protege plugin]]
 *** [[ ontopProInstallation | Installation ]]
@@ -29,7 +29,7 @@
 ** [[Ontop Preferences]]
 ** [[UseCases | How people use Ontop ]]
 
-* Learning more 
+* Learning more about Ontop 1.x
 ** [[ObdalibQuest| Quest SPARQL Engine]] 
 *** [[ObdalibQuestIntro| Introduction]]
 *** [[ObdalibQuestOntology| Ontology Language]] 
@@ -46,34 +46,16 @@
 *** [[ObdalibPluginJDBC| JDBC Drivers and connectivity]]
 *** [[MultiSchemaFeaturesIssues| Multi-schema]]
 
-** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
+** [[ObdalibDataIntegration| DB federation]] 
 *** [[ teiid | Teiid Setup ]]
 *** [[ BookFederationTutorial | Federation Tutorial ]]
 
-** [[MappingDesignTips| Performance Tips]]
+** [[MappingDesignTips| Performance Tips for Ontop 1.x]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
 *** [[Exact-Mappings | Redundant Unions ]]
 ** [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
-* Troubleshooting 
+* Troubleshooting Ontop 1.x
 ** [[FAQ | FAQ]]
 ** [[ObdalibIssues| Known Issues]]
 ** [[ObdalibPluginTroubleshooting| Troubleshooting]] 
-
-* Developer Guides 
-** [[ DeveloperHowToGit | Git workflow ]]
-** [[ Build | Build Ontop Bundles]]
-** [[ DeveloperHowToRelease | Make a new release ]]
-** [[ ObdalibPluginDebug | Build/debug Protege ]]
-** [[ SesameReposityDebug | Debug Jetty/Sesame ]]
-
-* Links
-** [http://ontop.inf.unibz.it/ Official Website]
-** [http://sourceforge.net/projects/ontop4obda/files/ SourceForge]
-** [https://github.com/ontop/ontop/wiki Wiki]
-** [https://groups.google.com/forum/#!forum/ontop4obda Google Group]
-** [https://github.com/ontop/ontop Source Code]
-** [https://www.facebook.com/obdaontop/ Facebook]
-** [https://twitter.com/ontop4obda Twitter]
-** [https://github.com/ontop/ontop/issues Issue Tracker] 
-** [https://travis-ci.org/ontop/ontop Travis CI]
