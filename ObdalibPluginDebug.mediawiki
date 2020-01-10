@@ -1,90 +1,9 @@
-__TOC__
 
+'''The content has moved to https://ontop-vkg.org/dev/debug-protege.html'''.
 
-<b>This page describe how to debug the Protege Plugin of Ontop from IntelliJ.<\b>
-
-If you just want to test the plugin (without debugging), you only need to follow the step of building the Protege plugin, and then run Protege as usual:
-```console
-$ build/distribution/ontop-protege/Protege-[protege-version]/run.sh
-```
-
-= Build the Protege plugin =
-
-== Requirements ==
-
-1. Make sure that the JAVA_HOME environment variable is set.
-For Mac:
-```console
-$ vim .bash_profile 
-Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
-$ source .bash_profile
-```
-
-2. Unzip the Protege distribution:
-```console
-$ cd build/distribution/ontop-protege
-$ unzip Protege-[protege-version]-platform-independent.zip
-```
-See  [[Build | here]] in case the folder build/distribution is empty.
-
-
-== Procedure ==
-
-<b>Each time you modify the code, you need to recompile and build the Ontop distribution as follows.</b>
-
-Suggested procedure:
-
-```console
-$ cd client/protege
-$ ./build-plugin.sh
-```
-
-Alternaltive procedure:
-
-1. Fom Ontop's root directory, compile and build Ontop bundles:
-```console
-$ mvn clean install -DskipTests
-```
-
-2. Compile the Ontop Protege plugin jar file:
-```console
-$ cd client/protege
-$ mvn bundle:bundle 
-```
-
-3. Copy the generated plugin into the Protege plugin directory:
-```console
-$ cp target/it.unibz.inf.ontop.protege-[ontop-version].jar ../../build/distribution/ontop-protege/Protege-[protege-version]/plugins/
-```
-If this is the first time you build the plugin, you may need to create the 'build/distribution/ontop-protege/Protege-[protege-version]/plugins/' directory.
-<b>Make sure that there is only one Protege plugin in build/distribution/ontop-protege/Protege-[protege-version]/plugins/.</b>
-
+We just keep a deprecated method.
 
 = Debug in IntelliJ =
-
-== Option 1: Remote debugger ==
-
-=== IntelliJ configuration ===
-
-* Create a remote configuration: 'Edit configurations', select 'Remote', then click '+'
-
-* Host: <code>localhost</code>
-
-* Port: choose a port number (<code>5005</code> in what follows) 
-
-=== Protege run options ===
-
-* Edit the the script  build/distribution/ontop-protege/Protege-[protege-version]/run.sh, adding the following JVM option:
-```
--agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005
-```
-* Note that parameter 'suspend' is set to 'y'
-
-=== Run / Debug ===
-
-* Execute build/distribution/ontop-protege/Protege-[protege-version]/run.sh
-
-* From IntelliJ, click on the Debug button (or Shift+F9)
 
 == Option 2 (deprecated): Run Protege from an IntelliJ configuration ==
 
