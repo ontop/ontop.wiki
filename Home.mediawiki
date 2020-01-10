@@ -13,12 +13,12 @@ It is kept as an archive for Ontop 1.x versions and for not-yet moved pages.
 * If you are using Chrome, install [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 * [https://www.google.it/?q=site:https://github.com/ontop/ontop/wiki With Google]
 
-== Examples ==
+== Getting started with Ontop 1.x ==
 * [[ObdalibFirstSteps| Former tutorials (unmaintained)]] 
 * [[ObdalibExamples| Examples]]
 * [[FAQ | Frequently Asked Questions (FAQ)]]
 
-== Using Ontop ==
+== Using Ontop 1.x ==
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
 ** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
 * Setup Ontop as API
@@ -33,7 +33,7 @@ It is kept as an archive for Ontop 1.x versions and for not-yet moved pages.
 * [[Ontop Preferences]]
 * [[UseCases | How people use -ontop-... ]]
 
-== Learning more ==
+== Learning more about Ontop 1.x ==
 * [[ObdalibQuest| Quest]] 
 * [[ontopOBDAModel| Ontop Mapping Language and OBDA Model ]] 
 * [[ObdalibDataIntegration| Multiple data sources]] 
@@ -42,22 +42,13 @@ It is kept as an archive for Ontop 1.x versions and for not-yet moved pages.
 ** [[Exact-Mappings | Tuning to eliminate Unions ]]
 * [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
-== Troubleshooting ==
+== Troubleshooting Ontop v1.x==
 * [[ObdalibIssues| Known Issues]]
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
-* [https://ontop-vkg.org/community/contributing/bug-report Reporting a bug]
 
-== Developers ==
+== Developers (to be migrated) ==
 * [[ DeveloperHowToGit | Git workflow ]]
 * [[ Build | Build Ontop bundles ]]
 * [[ DeveloperHowToRelease | Make a new release ]]
 * [[ ObdalibPluginDebug | Build and debug Protege plugin]]
 * [[ SesameReposityDebug | Debug Jetty with Sesame plugin in IntelliJ Idea]]
-* [ https://github.com/ontop/ontop/releases  Previous Releases]
-
-== Citations == 
-
-* If you use ontop in your work, please cite the following SWJ article for the system description. 
-** Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering SPARQL Queries over Relational Databases].  In: Semantic Web Journal 8.3 (2017), pp. 471–487.
-
-* If you want to cite the techniques behind Ontop. Check [http://ontop.inf.unibz.it/publications/ Our Publications].
