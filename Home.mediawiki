@@ -1,7 +1,5 @@
 __NOTOC__
 
-<img src="http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png" width="100" alt="Ontop"/>
-
 '''The documentation has moved to https://ontop-vkg.org'''
 
 This wiki is now '''deprecated and unmaintained'''. 
