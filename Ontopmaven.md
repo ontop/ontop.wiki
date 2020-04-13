@@ -1,6 +1,6 @@
-_valid for Ontop Version 1_
+_DEPRECATED. Only for Ontop Version 1.x_
 
-#  Using Ontop as Maven dependencies
+#  Using Ontop 1.x as Maven dependencies
 
 ## Intro
 
@@ -12,7 +12,7 @@ The artifactsId's are `ontop`, `ontop-obdalib-core`,  `ontop-obdalib-owlapi`, `o
 
 Please always use the [latest](https://oss.sonatype.org/index.html#nexus-search;quick~ontop) version.
 
-### Ontop as an OWLAPI library
+### Ontop 1.x as an OWLAPI library
 
 For instance, if you want to use the owlapi interface of Ontop, put the following in your pom.xml:
 
@@ -23,7 +23,7 @@ For instance, if you want to use the owlapi interface of Ontop, put the followin
 	<version>1.12.0</version>
 </dependency>
 ```
-### Ontop as a Sesame library
+### Ontop 1.x as a Sesame library
 
 If you want to use the sesame API interface of Ontop, use the following:
 
@@ -35,7 +35,7 @@ If you want to use the sesame API interface of Ontop, use the following:
 </dependency>
 ```
 
-### Ontop with R2RML
+### Ontop 1.x with R2RML
 
 If you need to use Ontop with R2RML, put the following dependency
 ```xml
@@ -62,6 +62,6 @@ and add the bolzano maven repo to your `pom.xml`
 	</repositories>
 ```
 
-## A complete example
+## A complete example for Ontop 1.x
 
 For a complete example, please visit https://github.com/ontop/ontop-api-examples .
