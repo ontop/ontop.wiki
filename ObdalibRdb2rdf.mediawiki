@@ -248,17 +248,6 @@ The -ontoPro- Protege plugin allows users to import a Turtle syntax R2RML mappin
 
 Exporting mappings from -ontoPro- takes all mappings of a specific data source and writes them in an R2RML Turtle syntax file. Note, that the exported file in cases of JOIN conditions will not be the same as a semantically equivalent input R2RML file.  This is due to the fact that -ontop- creates a new mapping for the join condition, and hence in the output this will appear as a new TriplesMap. This is necessary because of the existence of the WHERE clause (or joinCondition) for the join, hence we cannot include it in the mapping for the whole table (which is not conditioned). As mentioned, this will not alter the semantics or the correctness of the mappings in any way.
 
-=== Open issues ===
-
-* no support for inverseExpression
-* predicate cannot be uritemplate (column reference or template declaration) {it will be supported soon}
-* object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type {it will be supported soon}
-* no support for bnode in Quest
-* no support for sqlversion
-* no support for graphMaps (hence context graphs)
-* duplicate rows from database get processed as duplicate statements
-* bnode naming is arbitrary
-
 
 
 {{TracNotice|{{PAGENAME}}}}
