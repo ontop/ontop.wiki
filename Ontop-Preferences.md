@@ -1,8 +1,8 @@
-_valid for Ontop Version 1_
+_DEPRECATED. Only for Ontop Version 1.x_
 
-Ontop offers many different preferences for users to configure it considering their needs. Ontop can be configured both from the Protege plugin and from the source code. 
+Ontop 1.x offers many different preferences for users to configure it considering their needs. Ontop can be configured both from the Protege plugin and from the source code. 
 
-### Configure Ontop from the Protege Plugin 
+### Configure Ontop 1.x from the Protege Plugin 
 Go to <code>Launcher -> Preferences -> Quest</code> to configure Ontop preferences.
 
 #### First Order Reformulation
@@ -34,7 +34,7 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
   * **From active ontology's ABox:** This option indicates that the ABox data should be read from the loaded ontology.
   * **From the current mappings in the OBDA model:** This option indicates that the ABox data should be read from the OBDA model. Ontop materializes the data as triples into an H2 in-memory database which are mapped from database to ontology.  
 
-### Configure Ontop from the Source Code
+### Configure Ontop 1.x from the Source Code
 
 User should create a <code>.properties</code> file to configure Ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file by calling <code>setCurrentValueOf</code> function of <code>QuestPreferences</code> class. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge. User can also set each Ontop preference individually by calling <code>setCurrentValueOf</code> function.
 
@@ -109,7 +109,7 @@ The content of an example configuration file which is set to classic ABox mode i
 
   * **STORAGE_LOCATION** can be set as only <code>h2-inmemory</code>. Please look at *"Database location"* item.
 
-### Configure Ontop from command line
+### Configure Ontop 1.x from command line
 To configure Ontop preferences user can modify <code>QuestDefault.properties</code> file inside the jar file <code>ontop-reformulation-core-vvv.jar</code> (where vvv is the current version of ontop). This jar file is contained in the <code>lib</code> folder of <code>ontop-distribution</code> . <code>QuestDefault.properties</code> can be found inside the jar in the folder <code>/it/unibz/krdb/obda/owlrefplatform/core/</code>. 
 
 The user can modify the jar directly from command line, this is a way to avoid the null pointer exception:
