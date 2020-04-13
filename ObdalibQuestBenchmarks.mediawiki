@@ -1,13 +1,13 @@
-''valid for Ontop Version 1''
+''DEPRECATED. Only for Ontop Version 1.x''
 
 __TOC__
 
-== Performance ==
+== Performance tips for Ontop 1.x ==
 
 Improve your OBDA scenario by following [[ MappingDesignTips | MappingDesignTips ]].
 
 
-== Ontop Benchmarks ==
+== Ontop 1.x Benchmarks ==
 
 Check our new [ https://github.com/ontop/npd-benchmark  NPD Benchmark]!
 
