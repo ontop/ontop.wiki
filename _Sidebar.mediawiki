@@ -18,7 +18,6 @@
 *** [[Access-Ontop-end-point-with-Twinkle| Access with Twinkle]]
 *** [[ObdalibQuestSesameFAQ| FAQ]]
 
-** [[OntopCLI| Command line interface ]] 
 ** [[ObdalibRdb2rdf| R2RML]]
 ** Ontop Java API
 *** [[ObdalibOwlApi| OWL API]]
