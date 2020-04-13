@@ -1,8 +1,8 @@
-''valid for Ontop Version 1''
+''DEPRECATED. Only for Ontop Version 1.x''
 
 = Mapping, Ontology, and Query Design Tips =
 
-== Mapping  Design Tips ==
+== Mapping Design Tips for Ontop 1.x ==
 
 * Keep the SQL simple:
 
@@ -31,14 +31,14 @@
 
 * You can force the creation of a sub-view by adding a DISTINCT. It is something cheaper to join with a SELECT DISTINCT sub-view than with a highly redundant multi-set.
 
-== Ontology Design Tips ==
+== Ontology Design Tips for Ontop 1.x ==
 
 * Avoid declaring properties  domain and  range  unless you have good foreign keys on your tables.
 * Try to avoid long concept/properties hierarchies.
 * Try to avoid imports.
 
 
-== SPARQL Query Design Tips ==
+== SPARQL Query Design Tips for Ontop 1.x ==
 
 * Be specific when writing the query. The more specific concepts and properties you use, the faster we will perform. 
 * Try to avoid OPTIONALS.  In the SQL translation,  OPTIONALS are translated into LEFTJOIN.
@@ -51,7 +51,7 @@
 * Disks: in most cases they are the  bottlenecks of database performance. If possible put your data on a faster disk. 
 * Indexes and Keys: create indexes in your SQL tables for columns that are used in JOINs and or WHERE clauses. Ontop uses optimizations based mainly on primary keys. Indexes speed queries a lot. Use indexes where possible (when your data is more or less static, there are few inserts, or space is not an issue).
 
-== Benchmarking Tips ==
+== Benchmarking Tips for Ontop 1.x ==
 
 * System warmup: for the best performance allow the system to "warm up". First queries are always slower, because of connections to database, initializations, etc...
 
