@@ -45,11 +45,13 @@ A basic property file template can be found [here](/ontop/ontop/wiki/attachments
 
 The `ontop query` command is designed for users to be able to test their system quickly using the command line utilities. 
 You can use them if you already have a scenario test case including:
-* the ontology (owl) and the mappings (obda or RM2RML) files,
+* the ontology (owl) and the mappings (obda or R2RML) files,
 * a working database to connect to,
 * a SPARQL query file
 
 The `ontop query` command helps you to set up the system, run the query from the query string file over it, and get the results either in output file or terminal output. What the script actually does is to set up Ontop using the owl and the mapping file, parses the query from the file and executes it over the created instance of Ontop.
+
+Note that `ontop query` is NOT intended to be used in production and for benchmarking purposes. Most of its execution time is dedicated to offline tasks like DB metadata extraction and mapping processing. Query answering (i.e. answering the SPARQL query) takes usually much less time. For production and benchmarking purposes, please consider deploying Ontop as a SPARQL endpoint.
 
 ```
 $ ./ontop help query
