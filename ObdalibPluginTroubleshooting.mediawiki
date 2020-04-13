@@ -1,14 +1,14 @@
-''valid for Ontop Version 1''
+''DEPRECATED. Only for Ontop Version 1''
 
 __TOC__
 
-= Troubleshooting =
+= Troubleshooting (Ontop 1.x) =
 
-== Sesame ==
+== Sesame (Ontop 1.x) ==
 * See [[ObdalibQuestSesameFAQ| Sesame Workbench FAQ]]
 * Find useful information about troubleshooting the Sesame Workbench [[ObdalibQuestSesameFAQ| here]].
 
-== Troubleshoot Protege plugin ==
+== Troubleshoot Protege plugin (Ontop 1.x) ==
 
 === General ===
 
@@ -56,7 +56,7 @@ More information about [http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictio
 
 In Windows 7 and Windows Vista it could be necessary to '''start protege in Administrator mode''' otherwise sometimes you won't be able to save OBDA files. To do this, right click on the start script and do ''start with administrator privileges'' 
 
-== Database ==
+== Database (Ontop 1.x) ==
 ==== Casing problems with SQL identifiers ====
 If you experience the following error message: "Error in identifying column name",
 it may be due to casing problems with the SQL identifiers used in your mappings.
@@ -82,7 +82,7 @@ or modify the jdbc url to:
 jdbc:mysql://myserver:port/mydatabase?sessionVariables=sql_mode='ANSI'
 </pre>
 
-== Command line interface ==
+== Command line interface (Ontop 1.x) ==
 
 ==== ERROR reading .obda file with special characters ====
 Ontop CLI version could fail to load the mapping when special characters are present. 
