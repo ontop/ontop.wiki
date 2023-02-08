@@ -185,4 +185,3 @@ select ?title where {?x rdf:type :Store. ?x :sells ?y. ?y rdf:type :Book. ?y :ti
 
 [[BookFederationTutorial_Part2| Continue with the second part]]
 
-{{TracNotice|{{PAGENAME}}}}
