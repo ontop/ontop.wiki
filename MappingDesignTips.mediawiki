@@ -168,4 +168,3 @@ source		select bid, title, authorID from Book
 * use "DISTINCT" and "ORDER BY" in the SPARQL query only when necessary. It slows down performance significantly with large result sets.
 
 
-{{TracNotice|{{PAGENAME}}}}
