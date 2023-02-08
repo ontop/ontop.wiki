@@ -8,4 +8,3 @@ Integrating data with '''-ontop-''' and data federation tools (Teiid). Mapping n
 
 
 
-{{TracNotice|{{PAGENAME}}}}
