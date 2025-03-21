@@ -1,0 +1,1 @@
+Moved to https://ontop-vkg.org/guide/advanced/mapping-language
